@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getRelDropDesc_WSD" targetNamespace="http://saas20/BSU_Config/WSD/getRelDropDesc_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://saas20/BSU_Config/WSD/getRelDropDesc_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas20/BSU_Config/WSD/getRelDropDesc_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://saas20/BSU_Config/WSD/getRelDropDesc_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="getRelDropDesc">
+            <xsd:sequence>
+              <xsd:element name="release_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getRelDropDescResponse">
+            <xsd:sequence>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="releaseDrops" nillable="true" type="tns:ArrayOfreleaseDrops"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="releaseDrops">
+            <xsd:sequence>
+              <xsd:element name="drop_description" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfreleaseDrops">
+<xsd:sequence>
+			<xsd:element name="ArrayOfreleaseDropsItem" type="tns:releaseDrops" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getRelDropDesc" type="tns:getRelDropDesc"/>
+			<xsd:element name="getRelDropDescResponse" type="tns:getRelDropDescResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getRelDropDesc_WSD_PortType_getRelDropDescResponse">
+    <wsdl:part name="parameters" element="tns:getRelDropDescResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getRelDropDesc_WSD_PortType_getRelDropDesc">
+    <wsdl:part name="parameters" element="tns:getRelDropDesc">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getRelDropDesc_WSD_PortType">
+    <wsdl:operation name="getRelDropDesc">
+      <wsdl:input message="tns:getRelDropDesc_WSD_PortType_getRelDropDesc">
+    </wsdl:input>
+      <wsdl:output message="tns:getRelDropDesc_WSD_PortType_getRelDropDescResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getRelDropDesc_WSD_Binder" type="tns:getRelDropDesc_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getRelDropDesc">
+      <soap:operation soapAction="BSU_Config_WSD_getRelDropDesc_WSD_Binder_getRelDropDesc" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getRelDropDesc_WSD">
+    <wsdl:port name="BSU_Config_WSD_getRelDropDesc_WSD_Port" binding="tns:BSU_Config_WSD_getRelDropDesc_WSD_Binder">
+      <soap:address location="http://saas20:5555/ws/BSU_Config.WSD:getRelDropDesc_WSD/BSU_Config_WSD_getRelDropDesc_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='OrderAssetsIntegrationServerView' />
+  <property name='preferencesBean' value='OrderAssets' />
+  <design-time-attribute name='portlet' value='OrderAssets' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
+      <property name='id' value='propertySubGroup' />
+      <property name='style' value='width:60%;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <property name='width' value='90%' />
+          <control component-type='javax.faces.HtmlSelectOneListbox' renderer-type='javax.faces.Listbox'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='isListbox' />
+            <property name='onblur' value=' ' />
+            <property name='onchange' value=' ' />
+            <property name='onclick' value=' ' />
+            <property name='ondblclick' value=' ' />
+            <property name='onfocus' value=' ' />
+            <property name='onkeydown' value=' ' />
+            <property name='onkeypress' value=' ' />
+            <property name='onkeyup' value=' ' />
+            <property name='onmousedown' value=' ' />
+            <property name='onmousemove' value=' ' />
+            <property name='onmouseout' value=' ' />
+            <property name='onmouseover' value=' ' />
+            <property name='onmouseup' value=' ' />
+            <property name='size' value='10' />
+            <property name='useClientSideValidation' value='false' />
+            <property name='value' value='#{OrderAssetsIntegrationServerView.selectedAsset}' />
+            <property name='width' value='input50' />
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectItems' />
+              <property name='value' value='#{OrderAssetsIntegrationServerView.deployment_is_recordsProvider}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='center' />
+          <property name='id' value='staticCell1' />
+          <property name='width' value='10%' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow2' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell2' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{OrderAssetsIntegrationServerView.upOrderAssetsAction}' />
+                <property name='disabled' value='#{OrderAssetsIntegrationServerView.getDropDeploymentSealedCount.result.sealed_count==0}' />
+                <property name='id' value='upButton' />
+                <property name='refresh' value='defaultForm:isListbox' />
+                <property name='styleClass' value='portlet-font' />
+                <property name='value' value='Up' />
+                <property name='width' value='button6' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow3' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='id' value='staticCell5' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{OrderAssetsIntegrationServerView.downOrderAssetsAction}' />
+                <property name='disabled' value='#{OrderAssetsIntegrationServerView.getDropDeploymentSealedCount.result.sealed_count==0}' />
+                <property name='id' value='downButton' />
+                <property name='refresh' value='defaultForm:isListbox' />
+                <property name='styleClass' value='portlet-font' />
+                <property name='value' value='Down' />
+                <property name='width' value='button6' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='staticRow1' />
+      <property name='style' value='width:58%;' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='staticCell3' />
+        <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+          <design-time-attribute name='rolledUp' value='true' />
+          <property name='id' value='blockEdgePanel' />
+          <facet name='rightEdge'>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='disabled' value='#{OrderAssetsIntegrationServerView.getDropDeploymentSealedCount.result.sealed_count==0}' />
+              <property name='id' value='button' />
+              <property name='refresh' value='_none' />
+              <property name='toggle' value='defaultForm:confirmationModalDialog' />
+              <property name='value' value='Confirm' />
+              <property name='width' value='button6' />
+            </control>
+          </facet>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='confirmationModalDialog' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='value' value='Do you wish to confirm these changes of order?' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='id' value='button1' />
+          <property name='refresh' value='_none' />
+          <property name='toggle' value='defaultForm:confirmationModalDialog' />
+          <property name='value' value='Yes' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{OrderAssetsIntegrationServerView.confirmAction}' />
+          <property name='id' value='oneWayToggleButton' />
+          <property name='refresh' value='defaultForm:isListbox' />
+          <property name='toggle' value='defaultForm:confirmationModalDialog' />
+          <property name='value' value='No' />
+        </control>
+      </facet>
+    </control>
+  </control>
+</view>

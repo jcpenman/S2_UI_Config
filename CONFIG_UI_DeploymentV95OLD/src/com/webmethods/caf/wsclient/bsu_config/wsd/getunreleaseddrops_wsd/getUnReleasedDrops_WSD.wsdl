@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getUnReleasedDrops_WSD" targetNamespace="http://saas20/BSU_Config/WSD/getUnReleasedDrops_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://saas20/BSU_Config/WSD/getUnReleasedDrops_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas20/BSU_Config/WSD/getUnReleasedDrops_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://saas20/BSU_Config/WSD/getUnReleasedDrops_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="getUnReleasedDrops">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getUnReleasedDropsResponse">
+            <xsd:sequence>
+              <xsd:element name="UnReleasedDrops" nillable="true" type="tns:ArrayOfUnReleasedDrops"/>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="UnReleasedDrops">
+            <xsd:sequence>
+              <xsd:element name="DESCRIPTION" nillable="true" type="xsd:string"/>
+              <xsd:element name="DROP_ID" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfUnReleasedDrops">
+<xsd:sequence>
+			<xsd:element name="ArrayOfUnReleasedDropsItem" type="tns:UnReleasedDrops" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getUnReleasedDrops" type="tns:getUnReleasedDrops"/>
+			<xsd:element name="getUnReleasedDropsResponse" type="tns:getUnReleasedDropsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getUnReleasedDrops_WSD_PortType_getUnReleasedDropsResponse">
+    <wsdl:part name="parameters" element="tns:getUnReleasedDropsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getUnReleasedDrops_WSD_PortType_getUnReleasedDrops">
+    <wsdl:part name="parameters" element="tns:getUnReleasedDrops">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getUnReleasedDrops_WSD_PortType">
+    <wsdl:operation name="getUnReleasedDrops">
+      <wsdl:input message="tns:getUnReleasedDrops_WSD_PortType_getUnReleasedDrops">
+    </wsdl:input>
+      <wsdl:output message="tns:getUnReleasedDrops_WSD_PortType_getUnReleasedDropsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getUnReleasedDrops_WSD_Binder" type="tns:getUnReleasedDrops_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getUnReleasedDrops">
+      <soap:operation soapAction="BSU_Config_WSD_getUnReleasedDrops_WSD_Binder_getUnReleasedDrops" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getUnReleasedDrops_WSD">
+    <wsdl:port name="BSU_Config_WSD_getUnReleasedDrops_WSD_Port" binding="tns:BSU_Config_WSD_getUnReleasedDrops_WSD_Binder">
+      <soap:address location="http://saas20:5555/ws/BSU_Config.WSD:getUnReleasedDrops_WSD/BSU_Config_WSD_getUnReleasedDrops_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

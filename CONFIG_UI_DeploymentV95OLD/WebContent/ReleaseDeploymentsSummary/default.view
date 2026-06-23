@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ReleaseDeploymentsSummaryDefaultviewView' />
+  <property name='preferencesBean' value='ReleaseDeploymentsSummary' />
+  <design-time-attribute name='portlet' value='ReleaseDeploymentsSummary' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='releaseDeploymentsSummaryForm' />
+    <control component-type='com.webmethods.caf.faces.tree.AsyncTree' renderer-type='com.webmethods.caf.faces.tree.AsyncTree'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='footerClass' value='portlet-section-footer' />
+      <property name='headerClass' value='portlet-section-subheader' />
+      <property name='id' value='asyncTree' />
+      <property name='onclick' value=' ' />
+      <property name='ondblclick' value=' ' />
+      <property name='onkeydown' value=' ' />
+      <property name='onkeypress' value=' ' />
+      <property name='onkeyup' value=' ' />
+      <property name='onmousedown' value=' ' />
+      <property name='onmousemove' value=' ' />
+      <property name='onmouseout' value=' ' />
+      <property name='onmouseover' value=' ' />
+      <property name='onmouseup' value=' ' />
+      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+      <property name='selectedRowClass' value='portlet-section-selected' />
+      <property name='value' value='#{ReleaseDeploymentsSummaryDefaultviewView.releaseSummaryTreeProvider}' />
+      <property name='var' value='releaseSummaryTree' />
+      <property name='width' value='100%' />
+      <facet name='header'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='Release Summary' />
+        </control>
+      </facet>
+      <facet name='footer'>
+        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='style' value='text-align:center;' />
+          </control>
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.tree.TreeControl' renderer-type='com.webmethods.caf.faces.tree.TreeControl'>
+        <property name='id' value='treeControl' />
+        <property name='sort' value='#{releaseSummaryTree.nodeName}' />
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='style' value='font-weight: bolder' />
+          <property name='value' value='#{releaseSummaryTree.nodeName}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText1' />
+          <property name='value' value='#{releaseSummaryTree.releaseId}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Created By' />
+        <property name='sort' value='#{releaseSummaryTree.createdBy}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText3' />
+            <property name='value' value='Created By' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText4' />
+          <property name='value' value='#{releaseSummaryTree.createdBy}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Creation Date' />
+        <property name='sort' value='#{releaseSummaryTree.creationDate}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText5' />
+            <property name='value' value='Creation Date' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText6' />
+          <property name='value' value='#{releaseSummaryTree.creationDate}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Sealed' />
+        <property name='sort' value='#{releaseSummaryTree.sealed}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText7' />
+            <property name='value' value='Sealed' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText8' />
+          <property name='value' value='#{releaseSummaryTree.sealed}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Valid' />
+        <property name='sort' value='#{releaseSummaryTree.valid}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText9' />
+            <property name='value' value='Valid' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText10' />
+          <property name='value' value='#{releaseSummaryTree.valid}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.HiddenColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText2' />
+          <property name='value' value='#{releaseSummaryTree.dropId}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Description' />
+        <property name='sort' value='#{releaseSummaryTree.description}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText11' />
+            <property name='value' value='Description' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText12' />
+          <property name='value' value='#{releaseSummaryTree.description}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Has DB' />
+        <property name='sort' value='#{releaseSummaryTree.hasDB}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText13' />
+            <property name='value' value='Has DB' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText14' />
+          <property name='value' value='#{releaseSummaryTree.hasDB}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Has IS' />
+        <property name='sort' value='#{releaseSummaryTree.hasIS}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText15' />
+            <property name='value' value='Has IS' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText16' />
+          <property name='value' value='#{releaseSummaryTree.hasIS}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Has MWS' />
+        <property name='sort' value='#{releaseSummaryTree.hasMWS}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText17' />
+            <property name='value' value='Has MWS' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText18' />
+          <property name='value' value='#{releaseSummaryTree.hasMWS}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Has Wiring' />
+        <property name='sort' value='#{releaseSummaryTree.hasWiring}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText19' />
+            <property name='value' value='Has Wiring' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText20' />
+          <property name='value' value='#{releaseSummaryTree.hasWiring}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Drop Created By' />
+        <property name='sort' value='#{releaseSummaryTree.dropCreatedBy}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText21' />
+            <property name='value' value='Drop Created By' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText22' />
+          <property name='value' value='#{releaseSummaryTree.dropCreatedBy}' />
+        </control>
+      </control>
+      <control component-type='javax.faces.Column' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='Drop Created Date' />
+        <property name='sort' value='#{releaseSummaryTree.dropCreatedDate}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText23' />
+            <property name='value' value='Drop Created Date' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='id' value='htmlOutputText24' />
+          <property name='value' value='#{releaseSummaryTree.dropCreatedDate}' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='DropDeploymentSeperatorDefaultviewView' />
+  <property name='preferencesBean' value='DropDeploymentSeperator' />
+  <design-time-attribute name='portlet' value='DropDeploymentSeperator' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+      <property name='id' value='header' />
+      <property name='style' value='text-align: center' />
+      <property name='value' value='Drop Deployments' />
+    </control>
+  </control>
+</view>

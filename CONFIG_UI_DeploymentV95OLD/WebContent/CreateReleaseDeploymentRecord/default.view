@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='CreateReleaseDeploymentRecordDefaultviewView' />
+  <property name='preferencesBean' value='CreateReleaseDeploymentRecord' />
+  <design-time-attribute name='portlet' value='CreateReleaseDeploymentRecord' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='createReleaseForm' />
+    <property name='onclick' value=' ' />
+    <property name='ondblclick' value=' ' />
+    <property name='onkeydown' value=' ' />
+    <property name='onkeypress' value=' ' />
+    <property name='onkeyup' value=' ' />
+    <property name='onmousedown' value=' ' />
+    <property name='onmousemove' value=' ' />
+    <property name='onmouseout' value=' ' />
+    <property name='onmouseover' value=' ' />
+    <property name='onmouseup' value=' ' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='createReleaseBlockPanel' />
+      <property name='rendered' value='#{CreateReleaseDeploymentRecordDefaultviewView.getReleaseCount.result.releaseCount == 0}' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
+        <property name='id' value='propertyGroup' />
+        <property name='label' value='Create Release Deployment' />
+        <property name='rendered' value='#{CreateReleaseDeploymentRecordDefaultviewView.getReleaseCount.result.releaseCount == 0}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='firstDropStaticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell' />
+            <property name='width' value='45%' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='createDropButtonStaticCell' />
+            <property name='width' value='10%' />
+            <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+              <property name='for' value='createReleaseForm:releaseModalDialog' />
+              <property name='id' value='createReleaseButton' />
+              <property name='value' value='Create New Release' />
+              <property name='way' value='show' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell1' />
+            <property name='width' value='45%' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='staticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell2' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='releaseExistsText' />
+              <property name='rendered' value='#{CreateReleaseDeploymentRecordDefaultviewView.showReleaseExistsError==&apos;true&apos;}' />
+              <property name='style' value='color: #FF0000' />
+              <property name='value' value='#{CreateReleaseDeploymentRecordDefaultviewView.releaseExistsErrorMessage}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='errorStaticRow' />
+          <property name='rendered' value='#{CreateReleaseDeploymentRecordDefaultviewView.createReleaseDeploymentRecord_WSC.result.isErrorPresent == &apos;true&apos;}' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell4' />
+            <property name='width' value='10%' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell5' />
+            <property name='width' value='80%' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <design-time-attribute name='rolledUp' value='false' />
+              <property name='id' value='errorOutputText' />
+              <property name='style' value='text-align:center; font:bold;font-weight: bold;font-size: 30px' />
+              <property name='styleClass' value='portlet-msg-error' />
+              <property name='value' value='Error: #{CreateReleaseDeploymentRecordDefaultviewView.createReleaseDeploymentRecord_WSC.result.error_text}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell6' />
+            <property name='width' value='10%' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='releaseModalDialog' />
+        <facet name='title'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='value' value='Create New Release' />
+          </control>
+        </facet>
+        <facet name='submit'>
+          <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+            <property name='action' value='#{CreateReleaseDeploymentRecordDefaultviewView.createNewRelease}' />
+            <property name='disabled' value='#{CreateReleaseDeploymentRecordDefaultviewView.getReleaseCount.result.releaseCount &gt; 0}' />
+            <property name='id' value='createButton' />
+            <property name='onblur' value=' ' />
+            <property name='onclick' value=' ' />
+            <property name='ondblclick' value=' ' />
+            <property name='onfocus' value=' ' />
+            <property name='onkeydown' value=' ' />
+            <property name='onkeypress' value=' ' />
+            <property name='onkeyup' value=' ' />
+            <property name='onmousedown' value=' ' />
+            <property name='onmousemove' value=' ' />
+            <property name='onmouseout' value=' ' />
+            <property name='onmouseover' value=' ' />
+            <property name='onmouseup' value=' ' />
+            <property name='value' value='Create' />
+          </control>
+        </facet>
+        <facet name='cancel'>
+          <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+            <property name='for' value='releaseModalDialog' />
+            <property name='id' value='cancelButton' />
+            <property name='value' value='Cancel' />
+          </control>
+        </facet>
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+          <property name='id' value='propertyGroup1' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='propertyLine' />
+            <property name='label' value='Release Id' />
+            <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+              <validator validator-id='com.webmethods.caf.faces.validator.RegExp'>
+                <property name='customErrorMsg' value='Release ID must be either a number that can have two decimal places. ' />
+                <property name='pattern' value='^\d+(?:\.\d{1,2})?$' />
+                <property name='showCAFErrorMsg' value='false' />
+              </validator>
+              <property name='id' value='htmlInputText' />
+              <property name='maxlength' value='10' />
+              <property name='value' value='#{CreateReleaseDeploymentRecordDefaultviewView.releaseId}' />
+              <property name='width' value='input10' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

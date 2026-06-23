@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='AddDropToReleaseDefaultviewView' />
+  <property name='preferencesBean' value='AddDropToRelease' />
+  <design-time-attribute name='portlet' value='AddDropToRelease' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='addDropReleaseForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='addDropBlockPanel' />
+      <property name='rendered' value='#{AddDropToReleaseDefaultviewView.getReleaseCount.result.releaseCount == 1}' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
+        <property name='id' value='addDropPropertyGroup' />
+        <property name='label' value='ADD DROP TO RELEASE' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell' />
+            <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+              <property name='id' value='header1' />
+              <property name='value' value='Release #{AddDropToReleaseDefaultviewView.getReleaseCount.result.latestRelease}' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+              <property name='id' value='blockEdgePanel' />
+              <property name='rendered' value='false' />
+              <facet name='leftEdge'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                  <property name='id' value='releaseText' />
+                  <property name='style' value='font-size: 20px; font-weight: bold;' />
+                  <property name='value' value='Release #{AddDropToReleaseDefaultviewView.getReleaseCount.result.latestRelease}' />
+                </control>
+              </facet>
+            </control>
+            <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+              <property name='id' value='horizontalRule' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow1' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell1' />
+            <property name='width' value='15%' />
+            <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+              <property name='id' value='dropHeader' />
+              <property name='value' value='SELECT DROP' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+              <property name='disabledClass' value='disabled' />
+              <property name='enabledClass' value='enabled' />
+              <property name='id' value='selectDropDown' />
+              <property name='value' value='#{AddDropToReleaseDefaultviewView.drop_id}' />
+              <property name='width' value='input20' />
+              <control component-type='javax.faces.SelectItem' renderer-type=''>
+                <property name='id' value='selectItem' />
+                <property name='itemLabel' value='Please Select...' />
+              </control>
+              <control component-type='javax.faces.SelectItems' renderer-type=''>
+                <property name='id' value='selectItems' />
+                <property name='value' value='#{AddDropToReleaseDefaultviewView.unReleasedDropsProvider}' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell2' />
+            <property name='width' value='10%' />
+            <control component-type='javax.faces.HtmlCommandButton' renderer-type='com.webmethods.caf.faces.Button'>
+              <property name='action' value='#{AddDropToReleaseDefaultviewView.addDropAction}' signature='java.lang.String action()' />
+              <property name='forms' value='addDropReleaseForm:dummyDisjointForm' />
+              <property name='id' value='addDropButton' />
+              <property name='value' value='ADD DROP' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell3' />
+            <property name='width' value='75%' />
+            <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+              <property name='id' value='releaseContentsHeader' />
+              <property name='value' value='RELEASE CONTENTS' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+              <property name='id' value='dropListbox' />
+              <property name='rows' value='10' />
+              <property name='size' value='5' />
+              <property name='style' value='width:100%' />
+              <property name='value' value='#{AddDropToReleaseDefaultviewView.releaseDropsProvider}' />
+              <property name='var' value='row' />
+              <property name='width' value='input20' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='style' value='font-size: 15px; font-weight: bold;' />
+                <property name='value' value='#{AddDropToReleaseDefaultviewView.releaseDropsProvider.drop_description}' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow2' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell4' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText1' />
+              <property name='rendered' value='#{AddDropToReleaseDefaultviewView.appendDropToRelease.result.isErrorPresent == true}' />
+              <property name='style' value='text-align:center; font:bold;font-weight: bold;font-size: 30px' />
+              <property name='value' value='Error:  #{AddDropToReleaseDefaultviewView.appendDropToRelease.result.error_text}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='versionStaticRow' />
+          <property name='width' value='100%' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='versionStaticCell' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='versionErrorText' />
+              <property name='rendered' value='#{AddDropToReleaseDefaultviewView.updateSoftwareVersion.result.isErrorPresent == true}' />
+              <property name='style' value='text-align:center; font:bold;font-weight: bold;font-size: 3em; color: red;' />
+              <property name='value' value='Error: #{AddDropToReleaseDefaultviewView.updateSoftwareVersion.result.error_text}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow4' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell5' />
+            <property name='width' value='45%' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell6' />
+            <property name='width' value='10%' />
+            <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+              <property name='for' value='addDropReleaseForm:sealConfirmModalDialog' />
+              <property name='id' value='sealButton' />
+              <property name='value' value='SEAL' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell7' />
+            <property name='width' value='45%' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+        <property name='id' value='sealConfirmModalDialog' />
+        <property name='style' value='background-color: #FF8080' />
+        <facet name='title'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+            <property name='id' value='htmlOutputText' />
+            <property name='value' value='SEAL RELEASE CONFIRMATION' />
+          </control>
+        </facet>
+        <facet name='submit'>
+          <control component-type='javax.faces.HtmlCommandButton' renderer-type='com.webmethods.caf.faces.Button'>
+            <property name='action' value='#{AddDropToReleaseDefaultviewView.sealReleaseAction}' signature='java.lang.String action()' />
+            <property name='id' value='button' />
+            <property name='style' value='background-color: #FF6262; color: #000000' />
+            <property name='value' value='YES' />
+          </control>
+        </facet>
+        <facet name='cancel'>
+          <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+            <property name='for' value='addDropReleaseForm:sealConfirmModalDialog' />
+            <property name='id' value='oneWayToggleButton' />
+            <property name='style' value='background-color: #B3FFB3; color: #000000' />
+            <property name='value' value='NO' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='selectOneOutput' />
+          <property name='style' value='color: #000000; font-size: 14px; font-weight: bolder; font-style: oblique' />
+          <property name='value' value='Please confirm that you wish to seal Release #{AddDropToReleaseDefaultviewView.release_id}. This cannot be reverted via the user interface.' />
+        </control>
+      </control>
+    </control>
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='releaseNotesBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='id' value='releaseNotesPropertyGroup' />
+        <property name='label' value='ADD RELEASE NOTES' />
+        <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+          <property name='id' value='releaseNotesheader' />
+          <property name='value' value='Release Notes' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.standard.HtmlInputTextarea' renderer-type='com.webmethods.caf.faces.Textarea'>
+          <property name='id' value='releaseNotesTextarea' />
+          <property name='rows' value='20' />
+          <property name='value' value='#{AddDropToReleaseDefaultviewView.getReleaseNote.result.note}' />
+          <property name='width' value='input100' />
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow3' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell8' />
+            <property name='width' value='50%' />
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{AddDropToReleaseDefaultviewView.updateReleaseNote}' signature='java.lang.String action()' />
+              <property name='id' value='updateReleaseNotebutton' />
+              <property name='value' value='Update' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='right' />
+            <property name='id' value='staticCell9' />
+            <control component-type='com.webmethods.caf.faces.script.Growler' renderer-type='com.webmethods.caf.faces.script.Growler'>
+              <property name='id' value='growler' />
+              <property name='life' value='5' />
+              <property name='location' value='Bottom-Right' />
+              <property name='speedin' value='0.3' />
+              <property name='speedout' value='0.5' />
+              <property name='width' value='250px' />
+            </control>
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='emailLabel' />
+              <property name='style' value='font-size: 14px; font-weight: bolder' />
+              <property name='value' value='Enter email here' />
+            </control>
+            <control component-type='javax.faces.HtmlInputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <validator validator-id='com.webmethods.caf.faces.validator.Email'>
+                <property name='customErrorMsg' value='Please enter a valid email' />
+              </validator>
+              <property name='id' value='emailInput' />
+              <property name='value' value='#{AddDropToReleaseDefaultviewView.email}' />
+              <property name='width' value='input20' />
+            </control>
+            <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+              <property name='action' value='#{AddDropToReleaseDefaultviewView.sendReleaseNotice}' signature='java.lang.String action()' />
+              <property name='id' value='releaseNoticeButton' />
+              <property name='onclick' value='if (CAF.model(&quot;#{caf:cid(&quot;emailInput&quot;)}&quot;) == null || CAF.model(&quot;#{caf:cid(&quot;emailInput&quot;)}&quot;) == &quot;&quot;) {&#13;&#10;&#9;CAF.Growler.growl(&quot;#{caf:cid(&quot;growler&quot;)}&quot;, &quot;Email address required&quot;);&#13;&#10;&#9;//alert(&quot;Email address required&quot;);&#13;&#10;} ' />
+              <property name='refresh' value='_none' />
+              <property name='value' value='Send Release Notice' />
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

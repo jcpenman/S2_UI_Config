@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ShowDropDeploymentDefaultviewView' />
+  <property name='preferencesBean' value='ShowDropDeployment' />
+  <design-time-attribute name='portlet' value='ShowDropDeployment' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='propertyGroup' />
+      <property name='label' value='Show Drop Deployment' />
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='selectDropStaticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <control component-type='javax.faces.HtmlOutputLabel' renderer-type='javax.faces.Label'>
+            <property name='id' value='dropDeploymentLabel' />
+            <property name='separator' value=':' />
+            <property name='value' value='Select Drop' />
+          </control>
+          <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+            <property name='disabledClass' value='disabled' />
+            <property name='enabledClass' value='enabled' />
+            <property name='id' value='selectDropDeployment' />
+            <property name='onblur' value=' ' />
+            <property name='onchange' value='CAF.model(&apos;#{activePageBean.clientIds[&apos;selectHiddenCommand&apos;]}&apos;).raise();&#13;&#10;' />
+            <property name='onclick' value=' ' />
+            <property name='ondblclick' value=' ' />
+            <property name='onfocus' value=' ' />
+            <property name='onkeydown' value=' ' />
+            <property name='onkeypress' value=' ' />
+            <property name='onkeyup' value=' ' />
+            <property name='onmousedown' value=' ' />
+            <property name='onmousemove' value=' ' />
+            <property name='onmouseout' value=' ' />
+            <property name='onmouseover' value=' ' />
+            <property name='onmouseup' value=' ' />
+            <property name='value' value='#{ShowDropDeploymentDefaultviewView.dropDeploymentId}' />
+            <property name='width' value='input20' />
+            <control component-type='javax.faces.SelectItem' renderer-type=''>
+              <property name='id' value='selectItem' />
+            </control>
+            <control component-type='javax.faces.SelectItems' renderer-type=''>
+              <property name='id' value='selectDeployments' />
+              <property name='value' value='#{ShowDropDeploymentDefaultviewView.drop_deploymentsProvider}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+            <property name='action' value='#{ShowDropDeploymentDefaultviewView.dropInfoAction}' />
+            <property name='id' value='selectHiddenCommand' />
+            <property name='refresh' value='defaultForm:createPdfStaticRow, defaultForm:displayDropInfoStaticRow' />
+            <property name='toggle' value='_none' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+            <property name='id' value='horizontalRule' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='displayDropInfoStaticRow' />
+        <property name='width' value='100%' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='staticCell1' />
+          <property name='width' value='50%' />
+          <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+            <property name='id' value='header1' />
+            <property name='value' value='Deployment Action List' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+            <property name='id' value='listbox' />
+            <property name='rows' value='40' />
+            <property name='size' value='20' />
+            <property name='style' value='width: 100%;' />
+            <property name='value' value='#{ShowDropDeploymentDefaultviewView.instructionsProvider}' />
+            <property name='var' value='row' />
+            <property name='width' value='input100' />
+            <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+              <property name='id' value='formattedText' />
+              <property name='value' value='#{ShowDropDeploymentDefaultviewView.instructionsProvider.description}' />
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='staticCell2' />
+          <property name='width' value='574px' />
+          <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+            <property name='dir' value='ltr' />
+            <property name='id' value='header' />
+            <property name='style' value='position: left;' />
+            <property name='value' value='Drop Assets List ' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+            <property name='id' value='listbox1' />
+            <property name='rows' value='40' />
+            <property name='size' value='20' />
+            <property name='style' value='width: 559px' />
+            <property name='value' value='#{ShowDropDeploymentDefaultviewView.dropContentsProvider}' />
+            <property name='var' value='row' />
+            <property name='width' value='input100' />
+            <control component-type='com.webmethods.caf.faces.output.FormattedText' renderer-type='com.webmethods.caf.faces.output.FormattedText'>
+              <property name='id' value='formattedText' />
+              <property name='value' value='#{ShowDropDeploymentDefaultviewView.dropContentsProvider.filename}' />
+            </control>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='createPdfStaticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell3' />
+          <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+            <property name='id' value='blockEdgePanel' />
+            <property name='style' value='width: 93%;' />
+            <facet name='rightEdge'>
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{ShowDropDeploymentDefaultviewView.printPdfAction}' />
+                <property name='disabled' value='#{ShowDropDeploymentDefaultviewView.dropDeploymentId == null || ShowDropDeploymentDefaultviewView.dropDeploymentId == &quot;&quot;}' />
+                <property name='id' value='button' />
+                <property name='onblur' value=' ' />
+                <property name='onclick' value=' ' />
+                <property name='ondblclick' value=' ' />
+                <property name='onfocus' value=' ' />
+                <property name='onkeydown' value=' ' />
+                <property name='onkeypress' value=' ' />
+                <property name='onkeyup' value=' ' />
+                <property name='onmousedown' value=' ' />
+                <property name='onmousemove' value=' ' />
+                <property name='onmouseout' value=' ' />
+                <property name='onmouseover' value=' ' />
+                <property name='onmouseup' value=' ' />
+                <property name='toggle' value='_none' />
+                <property name='value' value='Create PDF Action List' />
+              </control>
+            </facet>
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+            <property name='id' value='pdfErrorScript' />
+            <property name='rendered' value='#{ShowDropDeploymentDefaultviewView.pdfError==&apos;true&apos;}' />
+            <property name='value' value='alert(CAF.model(&apos;#{activePageBean.clientIds[&quot;pdfErrorMessage&quot;]}&apos;).getValue());' />
+          </control>
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='pdfErrorMessage' />
+            <property name='value' value='#{ShowDropDeploymentDefaultviewView.pdfErrorMessage}' />
+          </control>
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='pdfFileNameInput' />
+            <property name='value' value='#{ShowDropDeploymentDefaultviewView.pdfFileName}' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+            <property name='id' value='viewPdfScript' />
+            <property name='rendered' value='#{ShowDropDeploymentDefaultviewView.createPdf==&apos;true&apos;}' />
+            <property name='value' value='// Get path and file name&#13;&#10;var fileName = CAF.model(&apos;#{activePageBean.clientIds[&quot;pdfFileNameInput&quot;]}&apos;).getValue();&#13;&#10;var pathName = CAF.model(&apos;#{activePageBean.clientIds[&quot;filePathInputHidden&quot;]}&apos;).getValue();&#13;&#10;&#13;&#10;// If file exists display PDF&#13;&#10;if (fileName.length &gt; 0 ) {&#13;&#10;&#9;&#9;&#9;&#9;&#13;&#10;&#9;&#9;    // File name is returned still formatted with URL encoding.  Convert file name from URL encoding&#13;&#10;&#9;&#9;&#9;var newFileName = unescape(fileName);&#9;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;&#13;&#10;&#9;&#9;&#9;// Open new window with PDF file&#13;&#10;&#9;&#9;&#9;window.open(pathName + newFileName + &quot;.pdf&quot;);&#13;&#10;&#9;&#9;&#9;&#13;&#10;} else {&#13;&#10;&#9;alert(&quot;No file name has been specified. Unable to open PDF&quot;);&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;&#13;&#10;' />
+          </control>
+          <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+            <property name='id' value='filePathInputHidden' />
+            <property name='value' value='#{ShowDropDeploymentDefaultviewView.filePath}' />
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

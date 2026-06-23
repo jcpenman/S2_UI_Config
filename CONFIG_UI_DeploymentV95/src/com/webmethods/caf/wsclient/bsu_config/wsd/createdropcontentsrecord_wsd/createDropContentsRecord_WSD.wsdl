@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="createDropContentsRecord_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/createDropContentsRecord_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/createDropContentsRecord_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/createDropContentsRecord_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/createDropContentsRecord_WSD">
+          <xsd:complexType name="createDropContentsRecord">
+            <xsd:sequence>
+              <xsd:element name="drop_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="asset_type_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="filename_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="user_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="createDropContentsRecordResponse">
+            <xsd:sequence>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:boolean"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="createDropContentsRecord" type="tns:createDropContentsRecord"/>
+			<xsd:element name="createDropContentsRecordResponse" type="tns:createDropContentsRecordResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="createDropContentsRecord_WSD_PortType_createDropContentsRecord">
+    <wsdl:part name="parameters" element="tns:createDropContentsRecord">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="createDropContentsRecord_WSD_PortType_createDropContentsRecordResponse">
+    <wsdl:part name="parameters" element="tns:createDropContentsRecordResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="createDropContentsRecord_WSD_PortType">
+    <wsdl:operation name="createDropContentsRecord">
+      <wsdl:input message="tns:createDropContentsRecord_WSD_PortType_createDropContentsRecord">
+    </wsdl:input>
+      <wsdl:output message="tns:createDropContentsRecord_WSD_PortType_createDropContentsRecordResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_createDropContentsRecord_WSD_Binder" type="tns:createDropContentsRecord_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="createDropContentsRecord">
+      <soap:operation soapAction="BSU_Config_WSD_createDropContentsRecord_WSD_Binder_createDropContentsRecord" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="createDropContentsRecord_WSD">
+    <wsdl:port name="BSU_Config_WSD_createDropContentsRecord_WSD_Port" binding="tns:BSU_Config_WSD_createDropContentsRecord_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:createDropContentsRecord_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

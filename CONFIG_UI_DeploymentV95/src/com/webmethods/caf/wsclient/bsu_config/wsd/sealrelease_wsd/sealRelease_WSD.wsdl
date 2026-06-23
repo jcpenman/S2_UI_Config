@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="sealRelease_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/sealRelease_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/sealRelease_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/sealRelease_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/sealRelease_WSD">
+          <xsd:complexType name="sealRelease">
+            <xsd:sequence>
+              <xsd:element name="Release_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="sealReleaseResponse">
+            <xsd:sequence>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="sealRelease" type="tns:sealRelease"/>
+			<xsd:element name="sealReleaseResponse" type="tns:sealReleaseResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="sealRelease_WSD_PortType_sealReleaseResponse">
+    <wsdl:part name="parameters" element="tns:sealReleaseResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="sealRelease_WSD_PortType_sealRelease">
+    <wsdl:part name="parameters" element="tns:sealRelease">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="sealRelease_WSD_PortType">
+    <wsdl:operation name="sealRelease">
+      <wsdl:input message="tns:sealRelease_WSD_PortType_sealRelease">
+    </wsdl:input>
+      <wsdl:output message="tns:sealRelease_WSD_PortType_sealReleaseResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_sealRelease_WSD_Binder" type="tns:sealRelease_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="sealRelease">
+      <soap:operation soapAction="BSU_Config_WSD_sealRelease_WSD_Binder_sealRelease" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="sealRelease_WSD">
+    <wsdl:port name="BSU_Config_WSD_sealRelease_WSD_Port" binding="tns:BSU_Config_WSD_sealRelease_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:sealRelease_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

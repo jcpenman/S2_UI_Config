@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='DropDeploymentsSummaryDefaultviewView' />
+  <property name='preferencesBean' value='DropDeploymentsSummary' />
+  <design-time-attribute name='portlet' value='DropDeploymentsSummary' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+      <property name='id' value='blockEdgePanel' />
+      <facet name='leftEdge'>
+        <control component-type='com.webmethods.caf.faces.export.ExportTableButton' renderer-type=''>
+          <property name='exportFileName' value='DropDeploymentSummary.csv' />
+          <property name='for' value='defaultForm:dropDeploymentSummaryTable' />
+          <property name='id' value='exportTableButton' />
+        </control>
+      </facet>
+    </control>
+    <control component-type='com.webmethods.caf.faces.table.AsyncTable' renderer-type='com.webmethods.caf.faces.table.AsyncTable'>
+      <property name='footerClass' value='portlet-section-footer' />
+      <property name='headerClass' value='portlet-section-subheader' />
+      <property name='id' value='dropDeploymentSummaryTable' />
+      <property name='rowClasses' value='portlet-section-body,portlet-section-alternate' />
+      <property name='rows' value='10' />
+      <property name='selectedRowClass' value='portlet-section-selected' />
+      <property name='value' value='#{DropDeploymentsSummaryDefaultviewView.dropDeploymentsProvider}' />
+      <property name='var' value='dropDeployment' />
+      <property name='width' value='100%' />
+      <facet name='header'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='Drop Deployments' />
+        </control>
+      </facet>
+      <facet name='footer'>
+        <control component-type='com.webmethods.caf.faces.table.PrevNext' renderer-type='com.webmethods.caf.faces.table.PrevNext'>
+          <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+            <property name='style' value='text-align:center;' />
+            <control component-type='com.webmethods.caf.faces.table.DataTotal' renderer-type='com.webmethods.caf.faces.table.DataTotal'>
+            </control>
+          </control>
+        </control>
+      </facet>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='DROP_ID' />
+        <property name='sort' value='#{dropDeployment.DROP_ID}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='DROP_ID' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.DROP_ID}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='DESCRIPTION' />
+        <property name='sort' value='#{dropDeployment.DESCRIPTION}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='DESCRIPTION' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlInputTextarea' renderer-type='javax.faces.Textarea'>
+          <property name='cols' value='50' />
+          <property name='disabled' value='true' />
+          <property name='readonly' value='true' />
+          <property name='rows' value='10' />
+          <property name='value' value='#{dropDeployment.DESCRIPTION}' />
+          <property name='width' value='input50' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='CONTAINS_DB' />
+        <property name='sort' value='#{dropDeployment.CONTAINS_DB}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='CONTAINS_DB' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.CONTAINS_DB}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='CONTAINS_IS' />
+        <property name='sort' value='#{dropDeployment.CONTAINS_IS}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='CONTAINS_IS' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.CONTAINS_IS}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='CONTAINS_MWS' />
+        <property name='sort' value='#{dropDeployment.CONTAINS_MWS}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='CONTAINS_MWS' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.CONTAINS_MWS}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='CONTAINS_WIRING' />
+        <property name='sort' value='#{dropDeployment.CONTAINS_WIRING}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='CONTAINS_WIRING' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.CONTAINS_WIRING}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='CREATED_BY' />
+        <property name='sort' value='#{dropDeployment.CREATED_BY}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='CREATED_BY' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.CREATED_BY}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='CREATED_DATE' />
+        <property name='sort' value='#{dropDeployment.CREATED_DATE}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='CREATED_DATE' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <converter converter-id='javax.faces.DateTime'>
+            <property name='pattern' value='#{user.profile[&quot;user.default.date.format&quot;]}' />
+          </converter>
+          <property name='value' value='#{dropDeployment.CREATED_DATE}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='SEALED' />
+        <property name='sort' value='#{dropDeployment.SEALED}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='SEALED' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.SEALED}' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.table.html.HtmlTableColumn' renderer-type='com.webmethods.caf.faces.render.table.IExtendedColumnRenderer'>
+        <property name='label' value='VALID' />
+        <property name='sort' value='#{dropDeployment.VALID}' />
+        <facet name='header'>
+          <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+            <property name='value' value='VALID' />
+          </control>
+        </facet>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+          <property name='value' value='#{dropDeployment.VALID}' />
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

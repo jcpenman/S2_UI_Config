@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getReleaseCount_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getReleaseCount_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getReleaseCount_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getReleaseCount_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getReleaseCount_WSD">
+          <xsd:complexType name="getReleaseCount">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getReleaseCountResponse">
+            <xsd:sequence>
+              <xsd:element name="releaseCount" nillable="true" type="xsd:string"/>
+              <xsd:element name="latestRelease" nillable="true" type="xsd:string"/>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getReleaseCount" type="tns:getReleaseCount"/>
+			<xsd:element name="getReleaseCountResponse" type="tns:getReleaseCountResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getReleaseCount_WSD_PortType_getReleaseCount">
+    <wsdl:part name="parameters" element="tns:getReleaseCount">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getReleaseCount_WSD_PortType_getReleaseCountResponse">
+    <wsdl:part name="parameters" element="tns:getReleaseCountResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getReleaseCount_WSD_PortType">
+    <wsdl:operation name="getReleaseCount">
+      <wsdl:input message="tns:getReleaseCount_WSD_PortType_getReleaseCount">
+    </wsdl:input>
+      <wsdl:output message="tns:getReleaseCount_WSD_PortType_getReleaseCountResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getReleaseCount_WSD_Binder" type="tns:getReleaseCount_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getReleaseCount">
+      <soap:operation soapAction="BSU_Config_WSD_getReleaseCount_WSD_Binder_getReleaseCount" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getReleaseCount_WSD">
+    <wsdl:port name="BSU_Config_WSD_getReleaseCount_WSD_Port" binding="tns:BSU_Config_WSD_getReleaseCount_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:getReleaseCount_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

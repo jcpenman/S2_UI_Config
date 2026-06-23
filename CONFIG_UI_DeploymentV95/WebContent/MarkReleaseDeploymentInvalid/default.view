@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='MarkReleaseDeploymentInvalidDefaultviewView' />
+  <property name='preferencesBean' value='MarkReleaseDeploymentInvalid' />
+  <design-time-attribute name='portlet' value='MarkReleaseDeploymentInvalid' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <design-time-attribute name='rolledUp' value='false' />
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='markReleaseDeploymentInvalidForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
+      <property name='id' value='invalidReleaseDeploymentPropertyGroup' />
+      <property name='label' value='Mark Release Invalid' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <design-time-attribute name='rolledUp' value='false' />
+        <property name='id' value='propertyLine' />
+        <property name='label' value='Release' />
+        <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+          <property name='disabledClass' value='disabled' />
+          <property name='enabledClass' value='enabled' />
+          <property name='id' value='releaseSelect' />
+          <property name='onchange' value=' CAF.model(&apos;#{activePageBean.clientIds[&apos;populateDetailsHiddenCmd&apos;]}&apos;).raise();' />
+          <property name='value' value='#{MarkReleaseDeploymentInvalidDefaultviewView.releaseId}' />
+          <property name='width' value='input20' />
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='nullSelectItem' />
+            <property name='itemLabel' value='Please select...' />
+          </control>
+          <control component-type='javax.faces.SelectItems' renderer-type=''>
+            <property name='id' value='selectItems' />
+            <property name='value' value='#{MarkReleaseDeploymentInvalidDefaultviewView.validReleaseDeploymentsProvider}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{MarkReleaseDeploymentInvalidDefaultviewView.populateDetails}' signature='java.lang.String action()' />
+          <property name='id' value='populateDetailsHiddenCmd' />
+          <property name='refresh' value='markReleaseDeploymentInvalidForm' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+        <property name='id' value='validReleaseDeploymentHideablePanel' />
+        <property name='visible' value='#{MarkReleaseDeploymentInvalidDefaultviewView.showRelease}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <design-time-attribute name='rolledUp' value='false' />
+          <property name='id' value='propertySubGroup' />
+          <property name='label' value='Valid Release Deployment' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='id' value='releasePropertyLine' />
+            <property name='label' value='Release' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='releaseTextOutput' />
+              <property name='value' value='#{MarkReleaseDeploymentInvalidDefaultviewView.validReleaseDeployment.releaseId}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='id' value='createByPropertyLine' />
+            <property name='label' value='Created By' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='createdByTextOutput' />
+              <property name='value' value='#{MarkReleaseDeploymentInvalidDefaultviewView.validReleaseDeployment.createdBy}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='id' value='dateCreatedPropertyLine' />
+            <property name='label' value='Date Created' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='dateCreatedOutput' />
+              <property name='value' value='#{MarkReleaseDeploymentInvalidDefaultviewView.validReleaseDeployment.createdDate}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='id' value='sealedPropertyLine' />
+            <property name='label' value='Sealed' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='sealedOutput' />
+              <property name='value' value='#{MarkReleaseDeploymentInvalidDefaultviewView.validReleaseDeployment.sealed}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+            <design-time-attribute name='rolledUp' value='false' />
+            <property name='id' value='blockEdgePanel' />
+            <property name='style' value='color: #000000; font-size: 14px; font-weight: bolder; font-style: oblique' />
+            <facet name='rightEdge'>
+              <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+                <property name='for' value='markReleaseDeploymentInvalidForm:invalidateModalDialog' />
+                <property name='id' value='oneWayToggleButton' />
+                <property name='value' value='Mark Invalid' />
+              </control>
+            </facet>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='false' />
+      <property name='id' value='invalidateModalDialog' />
+      <property name='style' value='background-color: #FF8080' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='value' value='Confirm Mark Invalid' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{MarkReleaseDeploymentInvalidDefaultviewView.invalidateRelease}' signature='java.lang.String action()' />
+          <property name='id' value='invalidateButton' />
+          <property name='style' value='background-color: #FF6262; color: #000000' />
+          <property name='value' value='Invalidate' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='markReleaseDeploymentInvalidForm:invalidateModalDialog' />
+          <property name='id' value='cancleInvalidateToggleButton' />
+          <property name='style' value='background-color: #B3FFB3; color: #000000' />
+          <property name='value' value='Cancel' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+        <property name='id' value='selectOneOutput' />
+        <property name='style' value='color: #000000; font-size: 14px; font-weight: bolder; font-style: oblique' />
+        <property name='value' value='Please confirm that you wish to invalidate Release #{MarkReleaseDeploymentInvalidDefaultviewView.releaseId}. This cannot be reverted via the user interface.' />
+      </control>
+    </control>
+  </control>
+</view>

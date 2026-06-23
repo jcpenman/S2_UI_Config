@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getDropDeploymentByDrop_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentByDrop_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentByDrop_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentByDrop_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentByDrop_WSD">
+          <xsd:complexType name="getDropDeploymentByDrop">
+            <xsd:sequence>
+              <xsd:element name="drop_id_in" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getDropDeploymentByDropResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="dropOutput" nillable="true" type="tns:dropOutput"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="dropOutput">
+            <xsd:sequence>
+              <xsd:element name="drop_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="description" nillable="true" type="xsd:string"/>
+              <xsd:element name="db" nillable="true" type="xsd:string"/>
+              <xsd:element name="contains_is" nillable="true" type="xsd:string"/>
+              <xsd:element name="mws" nillable="true" type="xsd:string"/>
+              <xsd:element name="wiring" nillable="true" type="xsd:string"/>
+              <xsd:element name="created_by" nillable="true" type="xsd:string"/>
+              <xsd:element name="creation_date" nillable="true" type="xsd:string"/>
+              <xsd:element name="sealed" nillable="true" type="xsd:string"/>
+              <xsd:element name="total_no_records" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="valid" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getDropDeploymentByDrop" type="tns:getDropDeploymentByDrop"/>
+			<xsd:element name="getDropDeploymentByDropResponse" type="tns:getDropDeploymentByDropResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getDropDeploymentByDrop_WSD_PortType_getDropDeploymentByDrop">
+    <wsdl:part name="parameters" element="tns:getDropDeploymentByDrop">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getDropDeploymentByDrop_WSD_PortType_getDropDeploymentByDropResponse">
+    <wsdl:part name="parameters" element="tns:getDropDeploymentByDropResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getDropDeploymentByDrop_WSD_PortType">
+    <wsdl:operation name="getDropDeploymentByDrop">
+      <wsdl:input message="tns:getDropDeploymentByDrop_WSD_PortType_getDropDeploymentByDrop">
+    </wsdl:input>
+      <wsdl:output message="tns:getDropDeploymentByDrop_WSD_PortType_getDropDeploymentByDropResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getDropDeploymentByDrop_WSD_Binder" type="tns:getDropDeploymentByDrop_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getDropDeploymentByDrop">
+      <soap:operation soapAction="BSU_Config_WSD_getDropDeploymentByDrop_WSD_Binder_getDropDeploymentByDrop" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getDropDeploymentByDrop_WSD">
+    <wsdl:port name="BSU_Config_WSD_getDropDeploymentByDrop_WSD_Port" binding="tns:BSU_Config_WSD_getDropDeploymentByDrop_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:getDropDeploymentByDrop_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

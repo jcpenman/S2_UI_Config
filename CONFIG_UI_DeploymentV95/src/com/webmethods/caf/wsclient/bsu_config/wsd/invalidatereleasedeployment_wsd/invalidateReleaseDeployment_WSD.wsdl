@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="invalidateReleaseDeployment_WSD" targetNamespace="http://saas20/BSU_Config/WSD/invalidateReleaseDeployment_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://saas20/BSU_Config/WSD/invalidateReleaseDeployment_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas20/BSU_Config/WSD/invalidateReleaseDeployment_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://saas20/BSU_Config/WSD/invalidateReleaseDeployment_WSD">
+          <xsd:complexType name="invalidateReleaseDeployment">
+            <xsd:sequence>
+              <xsd:element name="releaseId" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="invalidateReleaseDeploymentResponse">
+            <xsd:sequence>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="Error_Message" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="invalidateReleaseDeployment" type="tns:invalidateReleaseDeployment"/>
+			<xsd:element name="invalidateReleaseDeploymentResponse" type="tns:invalidateReleaseDeploymentResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="invalidateReleaseDeployment_WSD_PortType_invalidateReleaseDeploymentResponse">
+    <wsdl:part name="parameters" element="tns:invalidateReleaseDeploymentResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="invalidateReleaseDeployment_WSD_PortType_invalidateReleaseDeployment">
+    <wsdl:part name="parameters" element="tns:invalidateReleaseDeployment">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="invalidateReleaseDeployment_WSD_PortType">
+    <wsdl:operation name="invalidateReleaseDeployment">
+      <wsdl:input message="tns:invalidateReleaseDeployment_WSD_PortType_invalidateReleaseDeployment">
+    </wsdl:input>
+      <wsdl:output message="tns:invalidateReleaseDeployment_WSD_PortType_invalidateReleaseDeploymentResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_invalidateReleaseDeployment_WSD_Binder" type="tns:invalidateReleaseDeployment_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="invalidateReleaseDeployment">
+      <soap:operation soapAction="BSU_Config_WSD_invalidateReleaseDeployment_WSD_Binder_invalidateReleaseDeployment" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="invalidateReleaseDeployment_WSD">
+    <wsdl:port name="BSU_Config_WSD_invalidateReleaseDeployment_WSD_Port" binding="tns:BSU_Config_WSD_invalidateReleaseDeployment_WSD_Binder">
+      <soap:address location="http://saas20:5555/ws/BSU_Config.WSD:invalidateReleaseDeployment_WSD/BSU_Config_WSD_invalidateReleaseDeployment_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

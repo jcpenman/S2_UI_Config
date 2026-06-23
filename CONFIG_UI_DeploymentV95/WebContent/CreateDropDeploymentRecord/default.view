@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='CreateDropDeploymentRecordDefaultviewView' />
+  <property name='preferencesBean' value='CreateDropDeploymentRecord' />
+  <design-time-attribute name='portlet' value='CreateDropDeploymentRecord' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='createDropForm' />
+    <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+      <property name='id' value='createDropBlockPanel' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+        <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
+        <property name='id' value='createDropPropertyGroup' />
+        <property name='label' value='Create Drop Deployment' />
+        <property name='rendered' value='#{CreateDropDeploymentRecordDefaultviewView.sealedDropCount == 0}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='firstDropStaticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell' />
+            <property name='width' value='45%' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='createDropButtonStaticCell' />
+            <property name='width' value='10%' />
+            <control component-type='javax.faces.HtmlCommandButton' renderer-type='com.webmethods.caf.faces.Button'>
+              <property name='action' value='#{CreateDropDeploymentRecordDefaultviewView.createDropAction}' signature='java.lang.String action()' />
+              <property name='disabled' value='#{CreateDropDeploymentRecordDefaultviewView.sealedDropCount &gt; 0}' />
+              <property name='id' value='createDropButton' />
+              <property name='value' value='Create New Drop' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell1' />
+            <property name='width' value='45%' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='secondDropStaticRow' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell2' />
+            <property name='style' value='text-align: center;' />
+            <property name='width' value='43%' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='createDropResultsStaticCell' />
+            <property name='width' value='14%' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='resultsSelectOneOutput' />
+              <property name='style' value='text-align:center; font:bold;&#13;&#10;' />
+              <property name='value' value='#{CreateDropDeploymentRecordDefaultviewView.createDeploymentRecord.result.drop_message}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell3' />
+            <property name='style' value='text-align: center' />
+            <property name='width' value='43%' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow' />
+          <property name='rendered' value='#{CreateDropDeploymentRecordDefaultviewView.createDeploymentRecord.result.isErrorPresent==&apos;true&apos;}' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell4' />
+            <property name='width' value='10%' />
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='align' value='center' />
+            <property name='id' value='staticCell5' />
+            <property name='width' value='80%' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='errorOutputText' />
+              <property name='style' value='text-align:center; font:bold;' />
+              <property name='styleClass' value='portlet-msg-error' />
+              <property name='value' value='#{CreateDropDeploymentRecordDefaultviewView.createDeploymentRecord.result.error_text}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell6' />
+            <property name='width' value='10%' />
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

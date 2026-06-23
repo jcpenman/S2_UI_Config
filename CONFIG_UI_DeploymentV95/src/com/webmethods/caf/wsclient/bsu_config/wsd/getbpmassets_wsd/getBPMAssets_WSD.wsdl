@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getBPMAssets_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getBPMAssets_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getBPMAssets_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getBPMAssets_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getBPMAssets_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="get_BPMAssets">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="get_BPMAssetsResponse">
+            <xsd:sequence>
+              <xsd:element name="BPMModels" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="Error_Message" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="get_BPMAssets" type="tns:get_BPMAssets"/>
+			<xsd:element name="get_BPMAssetsResponse" type="tns:get_BPMAssetsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getBPMAssets_WSD_PortType_get_BPMAssetsResponse">
+    <wsdl:part name="parameters" element="tns:get_BPMAssetsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getBPMAssets_WSD_PortType_get_BPMAssets">
+    <wsdl:part name="parameters" element="tns:get_BPMAssets">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getBPMAssets_WSD_PortType">
+    <wsdl:operation name="get_BPMAssets">
+      <wsdl:input message="tns:getBPMAssets_WSD_PortType_get_BPMAssets">
+    </wsdl:input>
+      <wsdl:output message="tns:getBPMAssets_WSD_PortType_get_BPMAssetsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getBPMAssets_WSD_Binder" type="tns:getBPMAssets_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="get_BPMAssets">
+      <soap:operation soapAction="BSU_Config_WSD_getBPMAssets_WSD_Binder_get_BPMAssets" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getBPMAssets_WSD">
+    <wsdl:port name="BSU_Config_WSD_getBPMAssets_WSD_Port" binding="tns:BSU_Config_WSD_getBPMAssets_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:getBPMAssets_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

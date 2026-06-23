@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageflow:Pageflow xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:pageflow="http://www.sybase.com/suade/pageflow" id="pf14328105818080" configfile="/CONFIG_UI_DeploymentV95/WebContent/WEB-INF/faces-config.xml">
+  <nodes xsi:type="pageflow:PFPage" name="_default/*" x="122" y="178" id="pf14328105970411" referenceLink="//@navigationRule.0/@fromViewId|" outlinks="pf14328105970422" path="/_default/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="_default/default.view" x="338" y="178" id="pf14328105970423" referenceLink="//@navigationRule.0/@navigationCase.0/@toViewId|" inlinks="pf14328105970422" path="/_default/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="AddAssetRecords/*" x="122" y="562" id="pf14328105970424" referenceLink="//@navigationRule.1/@fromViewId|" outlinks="pf14328105970425" path="/AddAssetRecords/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="AddAssetRecords/default.view" x="338" y="562" id="pf14328105970426" referenceLink="//@navigationRule.1/@navigationCase.0/@toViewId|" inlinks="pf14328105970425" path="/AddAssetRecords/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="AddDropToRelease/*" x="122" y="946" id="pf14328105970427" referenceLink="//@navigationRule.2/@fromViewId|" outlinks="pf14328105970438" path="/AddDropToRelease/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="AddDropToRelease/default.view" x="338" y="946" id="pf14328105970439" referenceLink="//@navigationRule.2/@navigationCase.0/@toViewId|" inlinks="pf14328105970438" path="/AddDropToRelease/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="CreateDropDeploymentRecord/*" x="122" y="1330" id="pf14331525513620" referenceLink="//@navigationRule.3/@fromViewId|" outlinks="pf14331525513621" path="/CreateDropDeploymentRecord/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="CreateDropDeploymentRecord/default.view" x="338" y="1330" id="pf14331525513622" referenceLink="//@navigationRule.3/@navigationCase.0/@toViewId|" inlinks="pf14331525513621" path="/CreateDropDeploymentRecord/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="CreateReleaseDeploymentRecord/*" x="122" y="1714" id="pf14331525513623" referenceLink="//@navigationRule.4/@fromViewId|" outlinks="pf14331525513624" path="/CreateReleaseDeploymentRecord/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="CreateReleaseDeploymentRecord/default.view" x="338" y="1714" id="pf14331525513625" referenceLink="//@navigationRule.4/@navigationCase.0/@toViewId|" inlinks="pf14331525513624" path="/CreateReleaseDeploymentRecord/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="DropDeploymentSeperator/*" x="122" y="2098" id="pf14331525513626" referenceLink="//@navigationRule.5/@fromViewId|" outlinks="pf14331525513627" path="/DropDeploymentSeperator/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="DropDeploymentSeperator/default.view" x="338" y="2098" id="pf14331525513628" referenceLink="//@navigationRule.5/@navigationCase.0/@toViewId|" inlinks="pf14331525513627" path="/DropDeploymentSeperator/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="DropDeploymentsSummary/*" x="122" y="2482" id="pf14331525513629" referenceLink="//@navigationRule.6/@fromViewId|" outlinks="pf143315255136210" path="/DropDeploymentsSummary/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="DropDeploymentsSummary/default.view" x="338" y="2482" id="pf143315255136211" referenceLink="//@navigationRule.6/@navigationCase.0/@toViewId|" inlinks="pf143315255136210" path="/DropDeploymentsSummary/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="MarkDropInvalid/*" x="122" y="2866" id="pf143315255136212" referenceLink="//@navigationRule.7/@fromViewId|" outlinks="pf143315255136213" path="/MarkDropInvalid/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="MarkDropInvalid/default.view" x="338" y="2866" id="pf143315255136214" referenceLink="//@navigationRule.7/@navigationCase.0/@toViewId|" inlinks="pf143315255136213" path="/MarkDropInvalid/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="MarkReleaseDeploymentInvalid/*" x="122" y="3250" id="pf143315255136215" referenceLink="//@navigationRule.8/@fromViewId|" outlinks="pf143315255136216" path="/MarkReleaseDeploymentInvalid/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="MarkReleaseDeploymentInvalid/default.view" x="338" y="3250" id="pf143315255136217" referenceLink="//@navigationRule.8/@navigationCase.0/@toViewId|" inlinks="pf143315255136216" path="/MarkReleaseDeploymentInvalid/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReleaseDeploymentSeperator/*" x="122" y="3634" id="pf143315255136218" referenceLink="//@navigationRule.9/@fromViewId|" outlinks="pf143315255136219" path="/ReleaseDeploymentSeperator/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReleaseDeploymentSeperator/default.view" x="338" y="3634" id="pf143315255136220" referenceLink="//@navigationRule.9/@navigationCase.0/@toViewId|" inlinks="pf143315255136219" path="/ReleaseDeploymentSeperator/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReleaseDeploymentSummary/*" x="122" y="4018" id="pf143315255136221" referenceLink="//@navigationRule.10/@fromViewId|" outlinks="pf143315255136222" path="/ReleaseDeploymentSummary/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReleaseDeploymentSummary/default.view" x="338" y="4018" id="pf143315255136223" referenceLink="//@navigationRule.10/@navigationCase.0/@toViewId|" inlinks="pf143315255136222" path="/ReleaseDeploymentSummary/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReleaseDeploymentsSummary/*" x="122" y="4402" id="pf143315255136224" referenceLink="//@navigationRule.11/@fromViewId|" outlinks="pf143315255136225" path="/ReleaseDeploymentsSummary/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ReleaseDeploymentsSummary/default.view" x="338" y="4402" id="pf143315255136226" referenceLink="//@navigationRule.11/@navigationCase.0/@toViewId|" inlinks="pf143315255136225" path="/ReleaseDeploymentsSummary/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="SealDropDeployment/*" x="122" y="4786" id="pf143316814699127" referenceLink="//@navigationRule.12/@fromViewId|" outlinks="pf143316814699128" path="/SealDropDeployment/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="SealDropDeployment/default.view" x="338" y="4786" id="pf143316814699129" referenceLink="//@navigationRule.12/@navigationCase.0/@toViewId|" inlinks="pf143316814699128" path="/SealDropDeployment/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="SealReleaseDeployment/*" x="122" y="5170" id="pf143316814699130" referenceLink="//@navigationRule.13/@fromViewId|" outlinks="pf143316814699131" path="/SealReleaseDeployment/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="SealReleaseDeployment/default.view" x="338" y="5170" id="pf143316814699132" referenceLink="//@navigationRule.13/@navigationCase.0/@toViewId|" inlinks="pf143316814699131" path="/SealReleaseDeployment/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ShowDropDeployment/*" x="122" y="5554" id="pf143316814699133" referenceLink="//@navigationRule.14/@fromViewId|" outlinks="pf143316814699134" path="/ShowDropDeployment/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ShowDropDeployment/default.view" x="338" y="5554" id="pf143316814699135" referenceLink="//@navigationRule.14/@navigationCase.0/@toViewId|" inlinks="pf143316814699134" path="/ShowDropDeployment/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="ShowReleaseDeployment/*" x="122" y="5938" id="pf143323190375736" referenceLink="//@navigationRule.15/@fromViewId|" outlinks="pf143323190375737" path="/ShowReleaseDeployment/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="ShowReleaseDeployment/default.view" x="338" y="5938" id="pf143323190375738" referenceLink="//@navigationRule.15/@navigationCase.0/@toViewId|" inlinks="pf143323190375737" path="/ShowReleaseDeployment/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssets/*" x="122" y="7090" id="pf143323190375739" referenceLink="//@navigationRule.21/@fromViewId|" outlinks="pf143323190375740 pf143323361336442 pf14344543456350 pf14344543456351 pf14344543456352" path="/OrderAssets/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssets/default.view" x="338" y="6322" id="pf143323190375741" referenceLink="//@navigationRule.16/@navigationCase.0/@toViewId|" inlinks="pf143323190375740" path="/OrderAssets/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssetsdatabaseView/*" x="122" y="8242" id="pf143323361336443" referenceLink="//@navigationRule.17/@fromViewId|" outlinks="pf143323361336444" path="/OrderAssetsdatabaseView/*"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssetsdatabaseView/default.view" x="338" y="8242" id="pf143323361336445" referenceLink="//@navigationRule.17/@navigationCase.0/@toViewId|" inlinks="pf143323361336444" path="/OrderAssetsdatabaseView/default.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssets/OrderAssetsdatabaseView.view" x="338" y="6706" id="pf143323361336446" referenceLink="//@navigationRule.18/@navigationCase.0/@toViewId|" inlinks="pf143323361336442" path="/OrderAssets/OrderAssetsdatabaseView.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssets/database.view" x="338" y="7090" id="pf14344543456353" referenceLink="//@navigationRule.19/@navigationCase.0/@toViewId|" inlinks="pf14344543456350" path="/OrderAssets/database.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssets/IntegrationServer.view" x="338" y="7474" id="pf14344543456354" referenceLink="//@navigationRule.20/@navigationCase.0/@toViewId|" inlinks="pf14344543456351" path="/OrderAssets/IntegrationServer.view"/>
+  <nodes xsi:type="pageflow:PFPage" name="OrderAssets/MWS.view" x="338" y="7858" id="pf14344543456365" referenceLink="//@navigationRule.21/@navigationCase.0/@toViewId|" inlinks="pf14344543456352" path="/OrderAssets/MWS.view"/>
+  <links id="pf14328105970422" target="pf14328105970423" source="pf14328105970411" outcome="default"/>
+  <links id="pf14328105970425" target="pf14328105970426" source="pf14328105970424" outcome="default"/>
+  <links id="pf14328105970438" target="pf14328105970439" source="pf14328105970427" outcome="default"/>
+  <links id="pf14331525513621" target="pf14331525513622" source="pf14331525513620" outcome="default"/>
+  <links id="pf14331525513624" target="pf14331525513625" source="pf14331525513623" outcome="default"/>
+  <links id="pf14331525513627" target="pf14331525513628" source="pf14331525513626" outcome="default"/>
+  <links id="pf143315255136210" target="pf143315255136211" source="pf14331525513629" outcome="default"/>
+  <links id="pf143315255136213" target="pf143315255136214" source="pf143315255136212" outcome="default"/>
+  <links id="pf143315255136216" target="pf143315255136217" source="pf143315255136215" outcome="default"/>
+  <links id="pf143315255136219" target="pf143315255136220" source="pf143315255136218" outcome="default"/>
+  <links id="pf143315255136222" target="pf143315255136223" source="pf143315255136221" outcome="default"/>
+  <links id="pf143315255136225" target="pf143315255136226" source="pf143315255136224" outcome="default"/>
+  <links id="pf143316814699128" target="pf143316814699129" source="pf143316814699127" outcome="default"/>
+  <links id="pf143316814699131" target="pf143316814699132" source="pf143316814699130" outcome="default"/>
+  <links id="pf143316814699134" target="pf143316814699135" source="pf143316814699133" outcome="default"/>
+  <links id="pf143323190375737" target="pf143323190375738" source="pf143323190375736" outcome="default"/>
+  <links id="pf143323190375740" target="pf143323190375741" source="pf143323190375739" outcome="default"/>
+  <links id="pf143323361336444" target="pf143323361336445" source="pf143323361336443" outcome="default"/>
+  <links id="pf143323361336442" target="pf143323361336446" source="pf143323190375739" outcome="OrderAssetsdatabaseView"/>
+  <links id="pf14344543456350" target="pf14344543456353" source="pf143323190375739" outcome="database"/>
+  <links id="pf14344543456351" target="pf14344543456354" source="pf143323190375739" outcome="IntegrationServer"/>
+  <links id="pf14344543456352" target="pf14344543456365" source="pf143323190375739" outcome="MWS"/>
+</pageflow:Pageflow>

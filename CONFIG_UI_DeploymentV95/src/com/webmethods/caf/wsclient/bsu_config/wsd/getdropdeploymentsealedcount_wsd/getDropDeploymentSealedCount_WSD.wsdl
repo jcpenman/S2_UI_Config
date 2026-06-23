@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getDropDeploymentSealedCount_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentSealedCount_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentSealedCount_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentSealedCount_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getDropDeploymentSealedCount_WSD">
+          <xsd:complexType name="getDropDeploymentSealedCount">
+            <xsd:sequence>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getDropDeploymentSealedCountResponse">
+            <xsd:sequence>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="sealed_count" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="getDropDeploymentSealedCount" type="tns:getDropDeploymentSealedCount"/>
+			<xsd:element name="getDropDeploymentSealedCountResponse" type="tns:getDropDeploymentSealedCountResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getDropDeploymentSealedCount_WSD_PortType_getDropDeploymentSealedCount">
+    <wsdl:part name="parameters" element="tns:getDropDeploymentSealedCount">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getDropDeploymentSealedCount_WSD_PortType_getDropDeploymentSealedCountResponse">
+    <wsdl:part name="parameters" element="tns:getDropDeploymentSealedCountResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getDropDeploymentSealedCount_WSD_PortType">
+    <wsdl:operation name="getDropDeploymentSealedCount">
+      <wsdl:input message="tns:getDropDeploymentSealedCount_WSD_PortType_getDropDeploymentSealedCount">
+    </wsdl:input>
+      <wsdl:output message="tns:getDropDeploymentSealedCount_WSD_PortType_getDropDeploymentSealedCountResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getDropDeploymentSealedCount_WSD_Binder" type="tns:getDropDeploymentSealedCount_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getDropDeploymentSealedCount">
+      <soap:operation soapAction="BSU_Config_WSD_getDropDeploymentSealedCount_WSD_Binder_getDropDeploymentSealedCount" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getDropDeploymentSealedCount_WSD">
+    <wsdl:port name="BSU_Config_WSD_getDropDeploymentSealedCount_WSD_Port" binding="tns:BSU_Config_WSD_getDropDeploymentSealedCount_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:getDropDeploymentSealedCount_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

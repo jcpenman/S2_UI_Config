@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="updateDropDeployment_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/updateDropDeployment_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/updateDropDeployment_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/updateDropDeployment_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/updateDropDeployment_WSD">
+          <xsd:complexType name="updateDropDeployment">
+            <xsd:sequence>
+              <xsd:element name="drop_id_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="discription_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="contains_db" nillable="true" type="xsd:string"/>
+              <xsd:element name="contains_is" nillable="true" type="xsd:string"/>
+              <xsd:element name="contains_mws" nillable="true" type="xsd:string"/>
+              <xsd:element name="contains_wiring" nillable="true" type="xsd:string"/>
+              <xsd:element name="user_in" nillable="true" type="xsd:string"/>
+              <xsd:element name="sealed" nillable="true" type="xsd:string"/>
+              <xsd:element name="valid" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="updateDropDeploymentResponse">
+            <xsd:sequence>
+              <xsd:element name="ERROR_TEXT" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:boolean"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        			<xsd:element name="updateDropDeployment" type="tns:updateDropDeployment"/>
+			<xsd:element name="updateDropDeploymentResponse" type="tns:updateDropDeploymentResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="updateDropDeployment_WSD_PortType_updateDropDeployment">
+    <wsdl:part name="parameters" element="tns:updateDropDeployment">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="updateDropDeployment_WSD_PortType_updateDropDeploymentResponse">
+    <wsdl:part name="parameters" element="tns:updateDropDeploymentResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="updateDropDeployment_WSD_PortType">
+    <wsdl:operation name="updateDropDeployment">
+      <wsdl:input message="tns:updateDropDeployment_WSD_PortType_updateDropDeployment">
+    </wsdl:input>
+      <wsdl:output message="tns:updateDropDeployment_WSD_PortType_updateDropDeploymentResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_updateDropDeployment_WSD_Binder" type="tns:updateDropDeployment_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="updateDropDeployment">
+      <soap:operation soapAction="BSU_Config_WSD_updateDropDeployment_WSD_Binder_updateDropDeployment" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="updateDropDeployment_WSD">
+    <wsdl:port name="BSU_Config_WSD_updateDropDeployment_WSD_Port" binding="tns:BSU_Config_WSD_updateDropDeployment_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:updateDropDeployment_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

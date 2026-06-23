@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsclients>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getISAssets_WSD?WSDL" isService="BSU_Config.WSD:getISAssets_WSD" name="getISAssets_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getisassets_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getisassets_wsd/getISAssets_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getISAssets_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getisassets_wsd.IgetISAssets_WSD_PortType">
+<wsclient managedBean="Get_ISAssets" operation="get_ISAssets"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassets_wsd\IgetISAssets_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassets_wsd\getISAssets_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassets_wsd\get_ISAssetsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassets_wsd\get_ISAssets.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassets_wsd\getISAssets_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentsSummary_WSD?WSDL" isService="BSU_Config.WSD:getDropDeploymentsSummary_WSD" name="getDropDeploymentsSummary_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentssummary_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdropdeploymentssummary_wsd/getDropDeploymentsSummary_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentsSummary_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentssummary_wsd.IgetDropDeploymentsSummary_WSD_PortType">
+<wsclient managedBean="GetDropDeploymentsSummary" operation="getDropDeploymentsSummary"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentssummary_wsd\IgetDropDeploymentsSummary_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentssummary_wsd\getDropDeploymentsSummary_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentssummary_wsd\DropDeployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentssummary_wsd\getDropDeploymentsSummary.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentssummary_wsd\getDropDeploymentsSummaryResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentssummary_wsd\getDropDeploymentsSummary_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDBFiles_WSD?WSDL" isService="BSU_Config.WSD:getDBFiles_WSD" name="getDBFiles_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdbfiles_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdbfiles_wsd/getDBFiles_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDBFiles_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdbfiles_wsd.IgetDBFiles_WSD_PortType">
+<wsclient managedBean="Get_DBAssets" operation="get_DBAssets"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbfiles_wsd\IgetDBFiles_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbfiles_wsd\getDBFiles_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbfiles_wsd\get_DBAssets.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbfiles_wsd\get_DBAssetsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbfiles_wsd\getDBFiles_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getMWSAssets_WSD?WSDL" isService="BSU_Config.WSD:getMWSAssets_WSD" name="getMWSAssets_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getmwsassets_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getmwsassets_wsd/getMWSAssets_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getMWSAssets_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getmwsassets_wsd.IgetMWSAssets_WSD_PortType">
+<wsclient managedBean="Get_MWSAssets" operation="get_MWSAssets"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassets_wsd\IgetMWSAssets_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassets_wsd\getMWSAssets_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassets_wsd\get_MWSAssetsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassets_wsd\get_MWSAssets.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassets_wsd\getMWSAssets_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentSealedCount_WSD?WSDL" isService="BSU_Config.WSD:getDropDeploymentSealedCount_WSD" name="getDropDeploymentSealedCount_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentsealedcount_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdropdeploymentsealedcount_wsd/getDropDeploymentSealedCount_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentSealedCount_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentsealedcount_wsd.IgetDropDeploymentSealedCount_WSD_PortType">
+<wsclient managedBean="GetDropDeploymentSealedCount" operation="getDropDeploymentSealedCount"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsealedcount_wsd\IgetDropDeploymentSealedCount_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsealedcount_wsd\getDropDeploymentSealedCount_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsealedcount_wsd\getDropDeploymentSealedCountResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsealedcount_wsd\getDropDeploymentSealedCount.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsealedcount_wsd\getDropDeploymentSealedCount_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDeploymentRecordByAssetType_WSD?WSDL" isService="BSU_Config.WSD:getDeploymentRecordByAssetType_WSD" name="getDeploymentRecordByAssetTypeIS_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdeploymentrecordbyassettype_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdeploymentrecordbyassettype_wsd/getDeploymentRecordByAssetTypeIS_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDeploymentRecordByAssetType_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdeploymentrecordbyassettype_wsd.IgetDeploymentRecordByAssetType_WSD_PortType"/>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\IgetDeploymentRecordByAssetType_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetTypeResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\deployment_records.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDeploymentRecordByAssetType_WSD?WSDL" isService="BSU_Config.WSD:getDeploymentRecordByAssetType_WSD" name="IgetDeploymentRecordByAssetType_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdeploymentrecordbyassettype_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdeploymentrecordbyassettype_wsd/IgetDeploymentRecordByAssetType_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDeploymentRecordByAssetType_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdeploymentrecordbyassettype_wsd.IgetDeploymentRecordByAssetType_WSD_PortType"/>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\IgetDeploymentRecordByAssetType_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\deployment_records.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetTypeResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropDeployment_WSD?WSDL" isService="BSU_Config.WSD:updateDropDeployment_WSD" name="updateDropDeployment_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropdeployment_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/updatedropdeployment_wsd/updateDropDeployment_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropDeployment_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropdeployment_wsd.IupdateDropDeployment_WSD_PortType">
+<wsclient managedBean="UpdateDropDeployment" operation="updateDropDeployment"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropdeployment_wsd\IupdateDropDeployment_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropdeployment_wsd\updateDropDeployment_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropdeployment_wsd\updateDropDeploymentResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropdeployment_wsd\updateDropDeployment.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropdeployment_wsd\updateDropDeployment_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getRelDropDesc_WSD?WSDL" isService="BSU_Config.WSD:getRelDropDesc_WSD" name="getRelDropDesc_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getreldropdesc_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getreldropdesc_wsd/getRelDropDesc_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getRelDropDesc_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getreldropdesc_wsd.IgetRelDropDesc_WSD_PortType">
+<wsclient managedBean="GetRelDropDesc" operation="getRelDropDesc"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreldropdesc_wsd\IgetRelDropDesc_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreldropdesc_wsd\getRelDropDesc_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreldropdesc_wsd\getRelDropDesc.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreldropdesc_wsd\getRelDropDescResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreldropdesc_wsd\releaseDrops.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreldropdesc_wsd\getRelDropDesc_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropContentsRecords_WSD?WSDL" isService="BSU_Config.WSD:getDropContentsRecords_WSD" name="getDropContentsRecords_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdropcontentsrecords_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdropcontentsrecords_wsd/getDropContentsRecords_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropContentsRecords_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdropcontentsrecords_wsd.IgetDropContentsRecords_WSD_PortType">
+<wsclient managedBean="GetDropContentsRecords" operation="getDropContentsRecords"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropcontentsrecords_wsd\IgetDropContentsRecords_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropcontentsrecords_wsd\getDropContentsRecords_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropcontentsrecords_wsd\getDropContentsRecords.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropcontentsrecords_wsd\getDropContentsRecordsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropcontentsrecords_wsd\dropContents.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropcontentsrecords_wsd\getDropContentsRecords_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseCount_WSD?WSDL" isService="BSU_Config.WSD:getReleaseCount_WSD" name="getReleaseCount_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getreleasecount_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getreleasecount_wsd/getReleaseCount_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseCount_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getreleasecount_wsd.IgetReleaseCount_WSD_PortType">
+<wsclient managedBean="GetReleaseCount" operation="getReleaseCount"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasecount_wsd\IgetReleaseCount_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasecount_wsd\getReleaseCount_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasecount_wsd\getReleaseCount.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasecount_wsd\getReleaseCountResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasecount_wsd\getReleaseCount_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDeploymentSteps_WSD?WSDL" isService="BSU_Config.WSD:createDeploymentSteps_WSD" name="createDeploymentSteps_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.createdeploymentsteps_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/createdeploymentsteps_wsd/createDeploymentSteps_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDeploymentSteps_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.createdeploymentsteps_wsd.IcreateDeploymentSteps_WSD_PortType">
+<wsclient managedBean="CreateDeploymentSteps" operation="createDeploymentSteps"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentsteps_wsd\IcreateDeploymentSteps_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentsteps_wsd\createDeploymentSteps_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentsteps_wsd\DeploymentSteps.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentsteps_wsd\createDeploymentStepsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentsteps_wsd\createDeploymentSteps.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentsteps_wsd\createDeploymentSteps_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getValidDropDeployments_WSD?WSDL" isService="BSU_Config.WSD:getValidDropDeployments_WSD" name="getValidDropDeployments_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getvaliddropdeployments_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getvaliddropdeployments_wsd/getValidDropDeployments_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getValidDropDeployments_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getvaliddropdeployments_wsd.IgetValidDropDeployments_WSD_PortType">
+<wsclient managedBean="GetValidDropDeployments" operation="getValidDropDeployments"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvaliddropdeployments_wsd\IgetValidDropDeployments_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvaliddropdeployments_wsd\getValidDropDeployments_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvaliddropdeployments_wsd\ValidDropDeployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvaliddropdeployments_wsd\getValidDropDeploymentsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvaliddropdeployments_wsd\getValidDropDeployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvaliddropdeployments_wsd\getValidDropDeployments_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:invalidateReleaseDeployment_WSD?WSDL" isService="BSU_Config.WSD:invalidateReleaseDeployment_WSD" name="invalidateReleaseDeployment_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.invalidatereleasedeployment_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/invalidatereleasedeployment_wsd/invalidateReleaseDeployment_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:invalidateReleaseDeployment_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.invalidatereleasedeployment_wsd.IinvalidateReleaseDeployment_WSD_PortType">
+<wsclient managedBean="InvalidateReleaseDeployment" operation="invalidateReleaseDeployment"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatereleasedeployment_wsd\IinvalidateReleaseDeployment_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatereleasedeployment_wsd\invalidateReleaseDeployment_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatereleasedeployment_wsd\invalidateReleaseDeploymentResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatereleasedeployment_wsd\invalidateReleaseDeployment.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatereleasedeployment_wsd\invalidateReleaseDeployment_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContentsOrder_WSD?WSDL" isService="BSU_Config.WSD:updateDropContentsOrder_WSD" name="updateDropContentsOrderDB_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontentsorder_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/updatedropcontentsorder_wsd/updateDropContentsOrderDB_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContentsOrder_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontentsorder_wsd.IupdateDropContentsOrder_WSD_PortType"/>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\IupdateDropContentsOrder_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrderResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/Unit_Testing_services.Reports.flow:FS_getReleaseNotice_WSD?WSDL" isService="Unit_Testing_services.Reports.flow:FS_getReleaseNotice_WSD" name="FS_getReleaseNotice_WSD" package="com.webmethods.caf.wsclient.unit_testing_services.reports.flow.fs_getreleasenotice_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/unit_testing_services/reports/flow/fs_getreleasenotice_wsd/FS_getReleaseNotice_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/Unit_Testing_services.Reports.flow:FS_getReleaseNotice_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.unit_testing_services.reports.flow.fs_getreleasenotice_wsd.IFS_getReleaseNotice_WSD_PortType">
+<wsclient managedBean="GetReleaseNotice" operation="FS_getReleaseNotice"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\unit_testing_services\reports\flow\fs_getreleasenotice_wsd\IFS_getReleaseNotice_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\unit_testing_services\reports\flow\fs_getreleasenotice_wsd\FS_getReleaseNotice_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\unit_testing_services\reports\flow\fs_getreleasenotice_wsd\FS_getReleaseNotice.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\unit_testing_services\reports\flow\fs_getreleasenotice_wsd\FS_getReleaseNotice_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getAssetTypes_WSD?WSDL" isService="BSU_Config.WSD:getAssetTypes_WSD" name="getAssetTypes_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getassettypes_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getassettypes_wsd/getAssetTypes_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getAssetTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getassettypes_wsd.IgetAssetTypes_WSD_PortType">
+<wsclient managedBean="GetAssetTypes" operation="getAssetTypes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getassettypes_wsd\IgetAssetTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getassettypes_wsd\getAssetTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getassettypes_wsd\AssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getassettypes_wsd\getAssetTypesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getassettypes_wsd\getAssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getassettypes_wsd\getAssetTypes_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseDeploymentsSummary?WSDL" isService="BSU_Config.WSD:getReleaseDeploymentsSummary" name="getReleaseDeploymentsSummary" package="com.webmethods.caf.wsclient.bsu_config.wsd.getreleasedeploymentssummary" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getreleasedeploymentssummary/getReleaseDeploymentsSummary.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseDeploymentsSummary?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getreleasedeploymentssummary.IgetReleaseDeploymentsSummary_PortType">
+<wsclient managedBean="GetReleaseDeploymentsSummary" operation="getReleaseDeploymentsSummary"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasedeploymentssummary\IgetReleaseDeploymentsSummary_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasedeploymentssummary\getReleaseDeploymentsSummaryHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasedeploymentssummary\getReleaseDeploymentsSummaryResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasedeploymentssummary\getReleaseDeploymentsSummary.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasedeploymentssummary\ReleaseDeployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasedeploymentssummary\DropDetails.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasedeploymentssummary\getReleaseDeploymentsSummary.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:sealRelease_WSD?WSDL" isService="BSU_Config.WSD:sealRelease_WSD" name="sealRelease_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.sealrelease_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/sealrelease_wsd/sealRelease_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:sealRelease_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.sealrelease_wsd.IsealRelease_WSD_PortType">
+<wsclient managedBean="SealRelease" operation="sealRelease"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\sealrelease_wsd\IsealRelease_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\sealrelease_wsd\sealRelease_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\sealrelease_wsd\sealReleaseResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\sealrelease_wsd\sealRelease.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\sealrelease_wsd\sealRelease_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getMwsAssetTypes_WSD?WSDL" isService="BSU_Config.WSD:getMwsAssetTypes_WSD" name="getMwsAssetTypes_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getmwsassettypes_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getmwsassettypes_wsd/getMwsAssetTypes_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getMwsAssetTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getmwsassettypes_wsd.IgetMwsAssetTypes_WSD_PortType">
+<wsclient managedBean="GetMwsAssetTypes" operation="getMwsAssetTypes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassettypes_wsd\IgetMwsAssetTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassettypes_wsd\getMwsAssetTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassettypes_wsd\getMwsAssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassettypes_wsd\getMwsAssetTypesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassettypes_wsd\AssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getmwsassettypes_wsd\getMwsAssetTypes_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getBPMAssets_WSD?WSDL" isService="BSU_Config.WSD:getBPMAssets_WSD" name="getBPMAssets_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getbpmassets_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getbpmassets_wsd/getBPMAssets_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getBPMAssets_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getbpmassets_wsd.IgetBPMAssets_WSD_PortType">
+<wsclient managedBean="Get_BPMAssets" operation="get_BPMAssets"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassets_wsd\IgetBPMAssets_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassets_wsd\getBPMAssets_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassets_wsd\get_BPMAssets.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassets_wsd\get_BPMAssetsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassets_wsd\getBPMAssets_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:invalidateDropDeployment_WSD?WSDL" isService="BSU_Config.WSD:invalidateDropDeployment_WSD" name="invalidateDropDeployment_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.invalidatedropdeployment_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/invalidatedropdeployment_wsd/invalidateDropDeployment_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:invalidateDropDeployment_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.invalidatedropdeployment_wsd.IinvalidateDropDeployment_WSD_PortType">
+<wsclient managedBean="InvalidateDropDeployment" operation="invalidateDropDeployment"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatedropdeployment_wsd\IinvalidateDropDeployment_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatedropdeployment_wsd\invalidateDropDeployment_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatedropdeployment_wsd\invalidateDropDeploymentResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatedropdeployment_wsd\invalidateDropDeployment.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\invalidatedropdeployment_wsd\invalidateDropDeployment_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getValidReleaseDeployments_WSD?WSDL" isService="BSU_Config.WSD:getValidReleaseDeployments_WSD" name="getValidReleaseDeployments_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getvalidreleasedeployments_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getvalidreleasedeployments_wsd/getValidReleaseDeployments_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getValidReleaseDeployments_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getvalidreleasedeployments_wsd.IgetValidReleaseDeployments_WSD_PortType">
+<wsclient managedBean="GetValidReleaseDeployments" operation="getValidReleaseDeployments"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvalidreleasedeployments_wsd\IgetValidReleaseDeployments_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvalidreleasedeployments_wsd\getValidReleaseDeployments_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvalidreleasedeployments_wsd\getValidReleaseDeployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvalidreleasedeployments_wsd\ValidReleaseDeployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvalidreleasedeployments_wsd\getValidReleaseDeploymentsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getvalidreleasedeployments_wsd\getValidReleaseDeployments_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDropContentsRecord_WSD?WSDL" isService="BSU_Config.WSD:createDropContentsRecord_WSD" name="createDropContentsRecord_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.createdropcontentsrecord_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/createdropcontentsrecord_wsd/createDropContentsRecord_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDropContentsRecord_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.createdropcontentsrecord_wsd.IcreateDropContentsRecord_WSD_PortType">
+<wsclient managedBean="CreateDropContentsRecord" operation="createDropContentsRecord"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropcontentsrecord_wsd\IcreateDropContentsRecord_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropcontentsrecord_wsd\createDropContentsRecord_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropcontentsrecord_wsd\createDropContentsRecord.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropcontentsrecord_wsd\createDropContentsRecordResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropcontentsrecord_wsd\createDropContentsRecord_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getBpmAssetTypes_WSD?WSDL" isService="BSU_Config.WSD:getBpmAssetTypes_WSD" name="getBpmAssetTypes_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getbpmassettypes_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getbpmassettypes_wsd/getBpmAssetTypes_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getBpmAssetTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getbpmassettypes_wsd.IgetBpmAssetTypes_WSD_PortType">
+<wsclient managedBean="GetBpmAssetTypes" operation="getBpmAssetTypes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassettypes_wsd\IgetBpmAssetTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassettypes_wsd\getBpmAssetTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassettypes_wsd\AssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassettypes_wsd\getBpmAssetTypesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassettypes_wsd\getBpmAssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getbpmassettypes_wsd\getBpmAssetTypes_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDeploymentRecordByAssetType_WSD?WSDL" isService="BSU_Config.WSD:getDeploymentRecordByAssetType_WSD" name="getDeploymentRecordByAssetType_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdeploymentrecordbyassettype_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdeploymentrecordbyassettype_wsd/getDeploymentRecordByAssetType_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDeploymentRecordByAssetType_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdeploymentrecordbyassettype_wsd.IgetDeploymentRecordByAssetType_WSD_PortType">
+<wsclient managedBean="GetDeploymentRecordByAssetType" operation="getDeploymentRecordByAssetType"/>
+<wsclient managedBean="GetDeploymentRecordByAssetTypeIS" operation="getDeploymentRecordByAssetType"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\IgetDeploymentRecordByAssetType_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\deployment_records.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetTypeResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdeploymentrecordbyassettype_wsd\getDeploymentRecordByAssetType_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getAllDropDeployments_WSD?WSDL" isService="BSU_Config.WSD:getAllDropDeployments_WSD" name="getAllDropDeployments_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getalldropdeployments_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getalldropdeployments_wsd/getAllDropDeployments_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getAllDropDeployments_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getalldropdeployments_wsd.IgetAllDropDeployments_WSD_PortType">
+<wsclient managedBean="GetAllDropDeployments" operation="getAllDropDeployments"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getalldropdeployments_wsd\IgetAllDropDeployments_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getalldropdeployments_wsd\getAllDropDeployments_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getalldropdeployments_wsd\drop_deployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getalldropdeployments_wsd\getAllDropDeployments.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getalldropdeployments_wsd\getAllDropDeploymentsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getalldropdeployments_wsd\getAllDropDeployments_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getConfigData_WSD?WSDL" isService="BSU_Config.WSD:getConfigData_WSD" name="getConfigData_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getconfigdata_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getconfigdata_wsd/getConfigData_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getConfigData_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getconfigdata_wsd.IgetConfigData_WSD_PortType">
+<wsclient managedBean="GetConfigData" operation="getConfigData"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getconfigdata_wsd\IgetConfigData_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getconfigdata_wsd\getConfigData_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getconfigdata_wsd\getConfigDataResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getconfigdata_wsd\getConfigData.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getconfigdata_wsd\getConfigData_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getAllPackageInfo_WSD?WSDL" isService="BSU_Config.WSD:getAllPackageInfo_WSD" name="getAllPackageInfo_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getallpackageinfo_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getallpackageinfo_wsd/getAllPackageInfo_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getAllPackageInfo_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getallpackageinfo_wsd.IgetAllPackageInfo_WSD_PortType">
+<wsclient managedBean="GetAllIPackageInfo" operation="getAllIPackageInfo"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getallpackageinfo_wsd\IgetAllPackageInfo_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getallpackageinfo_wsd\getAllPackageInfo_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getallpackageinfo_wsd\PackageDescription.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getallpackageinfo_wsd\services.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getallpackageinfo_wsd\getAllIPackageInfoResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getallpackageinfo_wsd\getAllIPackageInfo.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getallpackageinfo_wsd\getAllPackageInfo_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContentsOrder_WSD?WSDL" isService="BSU_Config.WSD:updateDropContentsOrder_WSD" name="updateDropContentsOrderMWS_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontentsorder_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/updatedropcontentsorder_wsd/updateDropContentsOrderMWS_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContentsOrder_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontentsorder_wsd.IupdateDropContentsOrder_WSD_PortType">
+<wsclient managedBean="UpdateDropContentsOrderMWS" operation="updateDropContentsOrder"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\IupdateDropContentsOrder_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrderResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseIds_WSD?WSDL" isService="BSU_Config.WSD:getReleaseIds_WSD" name="getReleaseIds_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getreleaseids_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getreleaseids_wsd/getReleaseIds_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseIds_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getreleaseids_wsd.IgetReleaseIds_WSD_PortType">
+<wsclient managedBean="GetReleaseIds" operation="getReleaseIds"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleaseids_wsd\IgetReleaseIds_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleaseids_wsd\getReleaseIds_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleaseids_wsd\getReleaseIdsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleaseids_wsd\getReleaseIds.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleaseids_wsd\getReleaseIds_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContentsOrder_WSD?WSDL" isService="BSU_Config.WSD:updateDropContentsOrder_WSD" name="updateDropContentsOrderIS_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontentsorder_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/updatedropcontentsorder_wsd/updateDropContentsOrderIS_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContentsOrder_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontentsorder_wsd.IupdateDropContentsOrder_WSD_PortType">
+<wsclient managedBean="UpdateDropContentsOrderDB" operation="updateDropContentsOrder"/>
+<wsclient managedBean="UpdateDropContentsOrderIS" operation="updateDropContentsOrder"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\IupdateDropContentsOrder_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrderResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontentsorder_wsd\updateDropContentsOrder_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContents_WSD?WSDL" isService="BSU_Config.WSD:updateDropContents_WSD" name="updateDropContents_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontents_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/updatedropcontents_wsd/updateDropContents_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateDropContents_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.updatedropcontents_wsd.IupdateDropContents_WSD_PortType">
+<wsclient managedBean="UpdateDropContents" operation="updateDropContents"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontents_wsd\IupdateDropContents_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontents_wsd\updateDropContents_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontents_wsd\updateDropContentsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontents_wsd\updateDropContents.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatedropcontents_wsd\updateDropContents_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getIsAssetTypes_WSD?WSDL" isService="BSU_Config.WSD:getIsAssetTypes_WSD" name="getIsAssetTypes_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getisassettypes_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getisassettypes_wsd/getIsAssetTypes_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getIsAssetTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getisassettypes_wsd.IgetIsAssetTypes_WSD_PortType">
+<wsclient managedBean="GetIsAssetTypes" operation="getIsAssetTypes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassettypes_wsd\IgetIsAssetTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassettypes_wsd\getIsAssetTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassettypes_wsd\getIsAssetTypesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassettypes_wsd\AssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassettypes_wsd\getIsAssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getisassettypes_wsd\getIsAssetTypes_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getUnReleasedDrops_WSD?WSDL" isService="BSU_Config.WSD:getUnReleasedDrops_WSD" name="getUnReleasedDrops_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getunreleaseddrops_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getunreleaseddrops_wsd/getUnReleasedDrops_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getUnReleasedDrops_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getunreleaseddrops_wsd.IgetUnReleasedDrops_WSD_PortType">
+<wsclient managedBean="GetUnReleasedDrops" operation="getUnReleasedDrops"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getunreleaseddrops_wsd\IgetUnReleasedDrops_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getunreleaseddrops_wsd\getUnReleasedDrops_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getunreleaseddrops_wsd\UnReleasedDrops.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getunreleaseddrops_wsd\getUnReleasedDrops.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getunreleaseddrops_wsd\getUnReleasedDropsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getunreleaseddrops_wsd\getUnReleasedDrops_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createReleaseDeploymentRecord_WSD?WSDL" isService="BSU_Config.WSD:createReleaseDeploymentRecord_WSD" name="createReleaseDeploymentRecord_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.createreleasedeploymentrecord_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/createreleasedeploymentrecord_wsd/createReleaseDeploymentRecord_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createReleaseDeploymentRecord_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.createreleasedeploymentrecord_wsd.IcreateReleaseDeploymentRecord_WSD_PortType">
+<wsclient managedBean="CreateReleaseDeploymentRecord_WSC" operation="createReleaseDeploymentRecord"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createreleasedeploymentrecord_wsd\IcreateReleaseDeploymentRecord_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createreleasedeploymentrecord_wsd\createReleaseDeploymentRecord_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createreleasedeploymentrecord_wsd\createReleaseDeploymentRecord.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createreleasedeploymentrecord_wsd\createReleaseDeploymentRecordResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createreleasedeploymentrecord_wsd\createReleaseDeploymentRecord_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentSteps_WSC?WSDL" isService="BSU_Config.WSD:getDropDeploymentSteps_WSC" name="getDropDeploymentSteps_WSC" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentsteps_wsc" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdropdeploymentsteps_wsc/getDropDeploymentSteps_WSC.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentSteps_WSC?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentsteps_wsc.IgetDropDeploymentSteps_WSC_PortType">
+<wsclient managedBean="GetDropDeploymentSteps" operation="getDropDeploymentSteps"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsteps_wsc\IgetDropDeploymentSteps_WSC_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsteps_wsc\getDropDeploymentSteps_WSCHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsteps_wsc\getDropDeploymentStepsResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsteps_wsc\Steps.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsteps_wsc\Deploy_instructions.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsteps_wsc\getDropDeploymentSteps.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentsteps_wsc\getDropDeploymentSteps_WSC.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentByDrop_WSD?WSDL" isService="BSU_Config.WSD:getDropDeploymentByDrop_WSD" name="getDropDeploymentByDrop_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentbydrop_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdropdeploymentbydrop_wsd/getDropDeploymentByDrop_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentByDrop_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentbydrop_wsd.IgetDropDeploymentByDrop_WSD_PortType">
+<wsclient managedBean="GetDropDeploymentByDrop" operation="getDropDeploymentByDrop"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentbydrop_wsd\IgetDropDeploymentByDrop_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentbydrop_wsd\getDropDeploymentByDrop_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentbydrop_wsd\getDropDeploymentByDropResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentbydrop_wsd\dropOutput.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentbydrop_wsd\getDropDeploymentByDrop.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentbydrop_wsd\getDropDeploymentByDrop_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentRecord_WSD?WSDL" isService="BSU_Config.WSD:getDropDeploymentRecord_WSD" name="getDropDeploymentRecord_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentrecord_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdropdeploymentrecord_wsd/getDropDeploymentRecord_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDropDeploymentRecord_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdropdeploymentrecord_wsd.IgetDropDeploymentRecord_WSD_PortType">
+<wsclient managedBean="GetDropDeploymentRecord" operation="getDropDeploymentRecord"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentrecord_wsd\IgetDropDeploymentRecord_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentrecord_wsd\getDropDeploymentRecord_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentrecord_wsd\getDropDeploymentRecordResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentrecord_wsd\AssetDeploymentInfo.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentrecord_wsd\drop_contents.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentrecord_wsd\getDropDeploymentRecord.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdropdeploymentrecord_wsd\getDropDeploymentRecord_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="-1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDeploymentRecord_WSD?WSDL" isService="BSU_Config.WSD:createDeploymentRecord_WSD" name="createDeploymentRecord_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.createdeploymentrecord_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/createdeploymentrecord_wsd/createDeploymentRecord_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDeploymentRecord_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.createdeploymentrecord_wsd.IcreateDeploymentRecord_WSD_PortType">
+<wsclient managedBean="CreateDeploymentRecord" operation="createDeploymentRecord"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentrecord_wsd\IcreateDeploymentRecord_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentrecord_wsd\createDeploymentRecord_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentrecord_wsd\createDeploymentRecordResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentrecord_wsd\createDeploymentRecord.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdeploymentrecord_wsd\createDeploymentRecord_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDbAssetTypes_WSD?WSDL" isService="BSU_Config.WSD:getDbAssetTypes_WSD" name="getDbAssetTypes_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getdbassettypes_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getdbassettypes_wsd/getDbAssetTypes_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getDbAssetTypes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getdbassettypes_wsd.IgetDbAssetTypes_WSD_PortType">
+<wsclient managedBean="GetDbAssetTypes" operation="getDbAssetTypes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbassettypes_wsd\IgetDbAssetTypes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbassettypes_wsd\getDbAssetTypes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbassettypes_wsd\getDbAssetTypesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbassettypes_wsd\AssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbassettypes_wsd\getDbAssetTypes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getdbassettypes_wsd\getDbAssetTypes_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:appendDropToRelease_WSD?WSDL" isService="BSU_Config.WSD:appendDropToRelease_WSD" name="appendDropToRelease_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.appenddroptorelease_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/appenddroptorelease_wsd/appendDropToRelease_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:appendDropToRelease_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.appenddroptorelease_wsd.IappendDropToRelease_WSD_PortType">
+<wsclient managedBean="AppendDropToRelease" operation="appendDropToRelease"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\appenddroptorelease_wsd\IappendDropToRelease_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\appenddroptorelease_wsd\appendDropToRelease_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\appenddroptorelease_wsd\appendDropToReleaseResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\appenddroptorelease_wsd\appendDropToRelease.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\appenddroptorelease_wsd\appendDropToRelease_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDropInstructionsPDF_WSD?WSDL" isService="BSU_Config.WSD:createDropInstructionsPDF_WSD" name="createDropInstructionsPDF_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.createdropinstructionspdf_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/createdropinstructionspdf_wsd/createDropInstructionsPDF_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:createDropInstructionsPDF_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.createdropinstructionspdf_wsd.IcreateDropInstructionsPDF_WSD_PortType">
+<wsclient managedBean="CreateDropInstructionsPDF" operation="createDropInstructionsPDF"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropinstructionspdf_wsd\IcreateDropInstructionsPDF_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropinstructionspdf_wsd\createDropInstructionsPDF_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropinstructionspdf_wsd\Deployment_Process_Steps.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropinstructionspdf_wsd\createDropInstructionsPDFResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropinstructionspdf_wsd\createDropInstructionsPDF.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropinstructionspdf_wsd\Deployment_process_step.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\createdropinstructionspdf_wsd\createDropInstructionsPDF_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseNote_WSD?WSDL" isService="BSU_Config.WSD:getReleaseNote_WSD" name="getReleaseNote_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.getreleasenote_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/getreleasenote_wsd/getReleaseNote_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:getReleaseNote_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.getreleasenote_wsd.IgetReleaseNote_WSD_PortType">
+<wsclient managedBean="GetReleaseNote" operation="getReleaseNote"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasenote_wsd\IgetReleaseNote_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasenote_wsd\getReleaseNote_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasenote_wsd\getReleaseNoteResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasenote_wsd\getReleaseNote.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\getreleasenote_wsd\getReleaseNote_WSD.map</generatedfile>
+</webservice>
+<webservice authenticationMethod="1" isConnectionURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateReleaseNotes_WSD?WSDL" isService="BSU_Config.WSD:updateReleaseNotes_WSD" name="updateReleaseNotes_WSD" package="com.webmethods.caf.wsclient.bsu_config.wsd.updatereleasenotes_wsd" password="{AES}Y5IgMqjfvkgbg7p5VUZztw==" requiresAuth="true" soapLibrary="glue" useNamespaceForPackage="false" username="administrator" wsdlFile="src/com/webmethods/caf/wsclient/bsu_config/wsd/updatereleasenotes_wsd/updateReleaseNotes_WSD.wsdl" wsdlURL="http://192.168.186.204:5555/ws/BSU_Config.WSD:updateReleaseNotes_WSD?WSDL">
+<wsproxy className="com.webmethods.caf.wsclient.bsu_config.wsd.updatereleasenotes_wsd.IupdateReleaseNotes_WSD_PortType">
+<wsclient managedBean="UpdateReleaseNotes" operation="updateReleaseNotes"/>
+</wsproxy>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatereleasenotes_wsd\IupdateReleaseNotes_WSD_PortType.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatereleasenotes_wsd\updateReleaseNotes_WSDHelper.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatereleasenotes_wsd\updateReleaseNotesResponse.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatereleasenotes_wsd\updateReleaseNotes.java</generatedfile>
+<generatedfile>com\webmethods\caf\wsclient\bsu_config\wsd\updatereleasenotes_wsd\updateReleaseNotes_WSD.map</generatedfile>
+</webservice>
+</wsclients>

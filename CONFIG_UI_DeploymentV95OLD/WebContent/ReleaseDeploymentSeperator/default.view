@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='ReleaseDeploymentSeperatorDefaultviewView' />
+  <property name='preferencesBean' value='ReleaseDeploymentSeperator' />
+  <design-time-attribute name='portlet' value='ReleaseDeploymentSeperator' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+    <property name='id' value='header' />
+    <property name='style' value='text-align: center' />
+    <property name='value' value='Release Deployments' />
+  </control>
+</view>

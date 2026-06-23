@@ -1,0 +1,460 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='AddAssetRecordsDefaultviewView' />
+  <property name='preferencesBean' value='AddAssetRecords' />
+  <design-time-attribute name='portlet' value='AddAssetRecords' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <property name='disabled' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentSealedCount.result.sealed_count == 0 || facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
+      <property name='id' value='propertyGroup' />
+      <property name='label' value='Add Asset Records' />
+      <property name='rendered' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentSealedCount.result.sealed_count != 0}' />
+      <control component-type='com.webmethods.caf.faces.output.Header' renderer-type='com.webmethods.caf.faces.output.Header'>
+        <property name='id' value='header' />
+        <property name='value' value='Drop #{AddAssetRecordsDefaultviewView.drop_id}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='assetsStaticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='dbStaticCell' />
+          <property name='width' value='15%' />
+          <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+            <property name='disabled' value='true' />
+            <property name='id' value='dbCheckbox' />
+            <property name='label' value='Has Database Assets' />
+            <property name='readonly' value='true' />
+            <property name='value' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentRecord.result.assetDeploymentInfo.contains_db}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='iSstaticCell' />
+          <property name='width' value='15%' />
+          <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+            <property name='disabled' value='true' />
+            <property name='id' value='isCheckbox' />
+            <property name='label' value='Has IS Assets' />
+            <property name='readonly' value='true' />
+            <property name='value' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentRecord.result.assetDeploymentInfo.contains_is}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='mwsStaticCell' />
+          <property name='width' value='15%' />
+          <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+            <property name='disabled' value='true' />
+            <property name='id' value='mwsCheckbox' />
+            <property name='label' value='Has MWS Assets' />
+            <property name='readonly' value='true' />
+            <property name='value' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentRecord.result.assetDeploymentInfo.contains_mws}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='wiringStaticCell' />
+          <property name='width' value='15%' />
+          <control component-type='javax.faces.HtmlSelectBooleanCheckbox' renderer-type='javax.faces.Checkbox'>
+            <property name='disabled' value='true' />
+            <property name='id' value='wiringCheckbox' />
+            <property name='label' value='Has Wiring File' />
+            <property name='readonly' value='true' />
+            <property name='value' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentRecord.result.assetDeploymentInfo.contains_wiring}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.Script' renderer-type='com.webmethods.caf.faces.output.Script'>
+        <property name='id' value='messageScript' />
+        <property name='rendered' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentRecord.result.no_records==0}' />
+        <property name='value' value='alert(&quot;No drop deployment has been created&quot;); ' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+        <property name='id' value='upperHorizontalRule' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='staticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='descriptionStaticCell' />
+          <property name='width' value='45%' />
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='descriptionHtmlInputText' />
+            <property name='readonly' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+            <property name='style' value='width: 76%; height: 50px' />
+            <property name='value' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentRecord.result.assetDeploymentInfo.description}' />
+            <property name='width' value='input20' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='updateStaticCell' />
+          <property name='width' value='55%' />
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <design-time-attribute name='controlGetterMethod' value='getButton' />
+            <property name='action' value='#{AddAssetRecordsDefaultviewView.updateDescriptionAction}' />
+            <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+            <property name='id' value='button' />
+            <property name='refresh' value='defaultForm:descriptionStaticCell' />
+            <property name='style' value='vertical:center;' />
+            <property name='value' value='Update' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='wiringStaticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='wiringFilenameStaticCell' />
+          <property name='width' value='45%' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <property name='id' value='wiringPropertyLine' />
+            <property name='label' value='Wiring File Name' />
+          </control>
+          <control component-type='javax.faces.HtmlInputText' renderer-type='javax.faces.Text'>
+            <property name='id' value='wiringInputText' />
+            <property name='readonly' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+            <property name='value' value='#{AddAssetRecordsDefaultviewView.wiringFileName}' />
+            <property name='width' value='input40' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='align' value='left' />
+          <property name='id' value='wiringUpdateStaticCell' />
+          <property name='width' value='55%' />
+          <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+            <property name='action' value='#{AddAssetRecordsDefaultviewView.addWiringAction}' />
+            <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+            <property name='id' value='wiringUpdateButton' />
+            <property name='onclick' value='var wiringText  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;wiringInputText&apos;]}&apos;);&#13;&#10;&#13;&#10;if (wiringText.getValue().length &lt; 1) {&#13;&#10;&#9;&#9;return false;&#13;&#10;} ' />
+            <property name='value' value='Update' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+        <property name='id' value='assetStaticRow' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell' />
+          <property name='width' value='54%' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow1' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell2' />
+              <property name='width' value='25%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='bpmTypeComboBox' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.bpmAssetTypeId}' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem' />
+                  <property name='itemLabel' value='Select BPM' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.bpmAssetTypesProvider}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell3' />
+              <property name='width' value='65%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='true' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='bpmListComboBox' />
+                <property name='onchange' value='var bpmAssets  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;bpmTypeComboBox&apos;]}&apos;);&#13;&#10;var bpmList =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;bpmListComboBox&apos;]}&apos;);&#13;&#10;var bpmButton&#9;=&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;addBPMbutton&apos;]}&apos;);&#13;&#10;&#13;&#10;if (bpmAssets.getValue() != &quot;&quot; &amp;&amp; bpmList.getValue() != &quot;&quot;) {&#13;&#10;&#9;&#9;bpmButton.setDisabled(false);&#13;&#10;} else {&#13;&#10;&#9;&#9;bpmButton.setDisabled(true);&#13;&#10;}&#13;&#10;' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.bpmFileName}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem1' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems1' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.bpmAssetsProvider}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell4' />
+              <property name='width' value='10%' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{AddAssetRecordsDefaultviewView.addBpmAction}' />
+                <property name='disabled' value='true' />
+                <property name='id' value='addBPMbutton' />
+                <property name='refresh' value='defaultForm:assetStaticRow' />
+                <property name='style' value='width:100%;' />
+                <property name='value' value='Add BPM' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow2' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell5' />
+              <property name='width' value='25%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='mwsTypeComboBox' />
+                <property name='onchange' value='var mwsAssets  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;mwsTypeComboBox&apos;]}&apos;);&#13;&#10;var mwsList =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;mwsListComboBox&apos;]}&apos;);&#13;&#10;var mwsHidden =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;mwsAsyncHidden&apos;]}&apos;);&#13;&#10;var addButton = &#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;addMwsButton&apos;]}&apos;);&#13;&#10;&#13;&#10;addButton.setDisabled(true);&#13;&#10;&#13;&#10;if (mwsAssets.getValue() != &quot;&quot; ) {&#13;&#10;&#9;&#9;mwsHidden.raise();&#13;&#10;&#9;&#9;mwsList.setDisabled(false);&#13;&#10;} else {&#13;&#10;&#9;&#9;mwsList.setValue(&quot;&quot;);&#13;&#10;&#9;&#9;mwsList.setDisabled(true);&#9;&#9;&#13;&#10;}&#13;&#10;' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.mwsAssetTypeId}' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem2' />
+                  <property name='itemLabel' value='Select MWS Files' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems2' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.mwsAssetTypesProvider}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+                <property name='action' value='#{AddAssetRecordsDefaultviewView.selectMwsAssetAction}' />
+                <property name='id' value='mwsAsyncHidden' />
+                <property name='refresh' value='defaultForm:addMwsSelectCell' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell6' />
+              <property name='width' value='65%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='#{AddAssetRecordsDefaultviewView.pickedMwsAssetType==false}' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='mwsListComboBox' />
+                <property name='onchange' value='var mwsAssets  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;mwsTypeComboBox&apos;]}&apos;);&#13;&#10;var mwsList =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;mwsListComboBox&apos;]}&apos;);&#13;&#10;var mwsButton&#9;=&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;addMwsButton&apos;]}&apos;);&#13;&#10;&#13;&#10;if (mwsAssets.getValue() != &quot;&quot; &amp;&amp; mwsList.getValue() != &quot;&quot;) {&#13;&#10;&#9;&#9;mwsButton.setDisabled(false);&#13;&#10;} else {&#13;&#10;&#9;&#9;mwsButton.setDisabled(true);&#13;&#10;}&#13;&#10;&#13;&#10;' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.mwsFileName}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem3' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems3' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.selectedMwsAssetsProvider}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell7' />
+              <property name='width' value='10%' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{AddAssetRecordsDefaultviewView.addMwsAction}' />
+                <property name='disabled' value='true' />
+                <property name='id' value='addMwsButton' />
+                <property name='refresh' value='defaultForm:assetStaticRow' />
+                <property name='value' value='Add MWS' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow3' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell8' />
+              <property name='width' value='25%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='isTypeComboBox' />
+                <property name='onchange' value='var isAssets  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;isTypeComboBox&apos;]}&apos;);&#13;&#10;var isList =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;isListComboBox&apos;]}&apos;);&#13;&#10;var isHidden =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;isAsyncHidden&apos;]}&apos;);&#13;&#10;var addButton = &#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;addIsButton&apos;]}&apos;);&#13;&#10;&#13;&#10;addButton.setDisabled(true);&#13;&#10;&#13;&#10;if (isAssets.getValue() != &quot;&quot; ) {&#13;&#10;&#9;&#9;isHidden.raise();&#13;&#10;&#9;&#9;isList.setDisabled(false);&#13;&#10;} else {&#13;&#10;&#9;&#9;isList.setValue(&quot;&quot;);&#13;&#10;&#9;&#9;isList.setDisabled(true);&#13;&#10;}&#13;&#10;' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.isAssetTypeId}' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem4' />
+                  <property name='itemLabel' value='Select IS Files' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems4' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.isAssetTypesProvider}' />
+                </control>
+              </control>
+              <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+                <property name='action' value='#{AddAssetRecordsDefaultviewView.selectIsAssetAction}' />
+                <property name='id' value='isAsyncHidden' />
+                <property name='refresh' value='defaultForm:isSelectCell' />
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell9' />
+              <property name='width' value='65%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='#{AddAssetRecordsDefaultviewView.pickedIsAssetType==false}' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='isListComboBox' />
+                <property name='onchange' value='var isAssets  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;isTypeComboBox&apos;]}&apos;);&#13;&#10;var isList =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;isListComboBox&apos;]}&apos;);&#13;&#10;var isButton&#9;=&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;addIsButton&apos;]}&apos;);&#13;&#10;&#13;&#10;if (isAssets.getValue() != &quot;&quot; &amp;&amp; isList.getValue() != &quot;&quot;) {&#13;&#10;&#9;&#9;isButton.setDisabled(false);&#13;&#10;} else {&#13;&#10;&#9;&#9;isButton.setDisabled(true);&#9;&#9;&#9;&#9;&#13;&#10;}&#13;&#10;' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.isFileName}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem5' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems5' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.selectedIsAssetsProvider}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell10' />
+              <property name='width' value='10%' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{AddAssetRecordsDefaultviewView.addIsAction}' />
+                <property name='disabled' value='true' />
+                <property name='id' value='addIsButton' />
+                <property name='refresh' value='defaultForm:assetStaticRow' />
+                <property name='value' value='Add IS' />
+              </control>
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+            <property name='id' value='staticRow4' />
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell11' />
+              <property name='width' value='25%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='dbTypeComboBox' />
+                <property name='onchange' value='var dbAssets  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;dbTypeComboBox&apos;]}&apos;);&#13;&#10;var dbList =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;dbListComboBox&apos;]}&apos;);&#13;&#10;&#13;&#10;if (dbAssets.getValue() != &quot;&quot; ) {&#13;&#10;&#9;&#9;dbList.setDisabled(false);&#13;&#10;} else {&#13;&#10;&#9;&#9;dbList.setDisabled(true);&#13;&#10;}&#13;&#10;&#13;&#10;&#13;&#10;' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.dbAssetTypeId}' />
+                <property name='width' value='input10' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem6' />
+                  <property name='itemLabel' value='Select DB Scripts' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems6' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.dbAssetTypesProvider}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='left' />
+              <property name='id' value='staticCell12' />
+              <property name='width' value='65%' />
+              <control component-type='javax.faces.HtmlSelectOneMenu' renderer-type='javax.faces.Menu'>
+                <property name='disabled' value='true' />
+                <property name='disabledClass' value='disabled' />
+                <property name='enabledClass' value='enabled' />
+                <property name='id' value='dbListComboBox' />
+                <property name='onchange' value='var dbAssets  =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;dbTypeComboBox&apos;]}&apos;);&#13;&#10;var dbList =&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;dbListComboBox&apos;]}&apos;);&#13;&#10;var dbButton&#9;=&#9;CAF.model(&apos;#{activePageBean.clientIds[&apos;addDbButton&apos;]}&apos;);&#13;&#10;&#13;&#10;if (dbAssets.getValue() != &quot;&quot; &amp;&amp; dbList.getValue() != &quot;&quot;) {&#13;&#10;&#9;&#9;dbButton.setDisabled(false);&#13;&#10;} else {&#13;&#10;&#9;&#9;dbButton.setDisabled(true);&#13;&#10;}&#13;&#10;' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.dbFileName}' />
+                <property name='width' value='input20' />
+                <control component-type='javax.faces.SelectItem' renderer-type=''>
+                  <property name='id' value='selectItem7' />
+                </control>
+                <control component-type='javax.faces.SelectItems' renderer-type=''>
+                  <property name='id' value='selectItems7' />
+                  <property name='value' value='#{AddAssetRecordsDefaultviewView.dbAssetsProvider}' />
+                </control>
+              </control>
+            </control>
+            <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+              <property name='align' value='center' />
+              <property name='id' value='staticCell13' />
+              <property name='width' value='10%' />
+              <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+                <property name='action' value='#{AddAssetRecordsDefaultviewView.addDbAction}' />
+                <property name='disabled' value='true' />
+                <property name='id' value='addDbButton' />
+                <property name='refresh' value='defaultForm:assetStaticRow' />
+                <property name='value' value='Add DB' />
+              </control>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+          <property name='id' value='staticCell1' />
+          <property name='width' value='45%' />
+          <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+            <property name='id' value='latestAddedFilesBox' />
+            <property name='rows' value='10' />
+            <property name='size' value='5' />
+            <property name='value' value='#{AddAssetRecordsDefaultviewView.addedFilesProvider}' />
+            <property name='var' value='row' />
+            <property name='width' value='input100' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+              <property name='id' value='htmlOutputText' />
+              <property name='value' value='#{AddAssetRecordsDefaultviewView.addedFilesProvider}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+            <property name='id' value='blockEdgePanel' />
+            <facet name='rightEdge'>
+              <control component-type='javax.faces.HtmlCommandButton' renderer-type='javax.faces.Button'>
+                <property name='action' value='#{AddAssetRecordsDefaultviewView.clearAddedFilesAction}' />
+                <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;}' />
+                <property name='id' value='addContentButton' />
+                <property name='value' value='Add content' />
+              </control>
+            </facet>
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.output.HorizontalRule' renderer-type='com.webmethods.caf.faces.output.HorizontalRule'>
+        <property name='id' value='horizontalRule' />
+      </control>
+      <control component-type='javax.faces.HtmlPanelGroup' renderer-type='com.webmethods.caf.faces.panel.BlockPanel'>
+        <property name='id' value='contentsBlockPanel' />
+        <property name='rendered' value='#{AddAssetRecordsDefaultviewView.getDropDeploymentRecord.result.content_count &gt; 0}' />
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow5' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell14' />
+            <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+              <property name='id' value='blockEdgePanel1' />
+              <facet name='leftEdge'>
+                <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                  <property name='id' value='htmlOutputText' />
+                  <property name='raw' value='true' />
+                  <property name='style' value='text-align:center; font:bold;' />
+                  <property name='value' value='Current Contents' />
+                </control>
+              </facet>
+            </control>
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.panel.StaticRow' renderer-type='com.webmethods.caf.faces.panel.StaticRow'>
+          <property name='id' value='staticRow6' />
+          <control component-type='com.webmethods.caf.faces.panel.StaticCell' renderer-type='com.webmethods.caf.faces.panel.StaticCell'>
+            <property name='id' value='staticCell15' />
+            <control component-type='com.webmethods.caf.faces.list.Listbox' renderer-type='com.webmethods.caf.faces.list.Listbox'>
+              <property name='id' value='allAddedFilesBox' />
+              <property name='rows' value='20' />
+              <property name='size' value='5' />
+              <property name='style' value='width:100%;' />
+              <property name='value' value='#{AddAssetRecordsDefaultviewView.drop_contentsProvider}' />
+              <property name='var' value='row' />
+              <property name='width' value='input20' />
+              <control component-type='javax.faces.HtmlOutputText' renderer-type='javax.faces.Text'>
+                <property name='id' value='htmlOutputText' />
+                <property name='raw' value='true' />
+                <property name='value' value='#{AddAssetRecordsDefaultviewView.drop_contentsProvider.filename}' />
+              </control>
+            </control>
+          </control>
+        </control>
+      </control>
+    </control>
+  </control>
+</view>

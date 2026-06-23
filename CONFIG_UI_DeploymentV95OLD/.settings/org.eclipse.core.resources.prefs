@@ -1,0 +1,13 @@
+eclipse.preferences.version=1
+encoding//WebContent/AddAssetRecords/default.view=UTF-8
+encoding//WebContent/AddDropToRelease/default.view=UTF-8
+encoding//WebContent/CreateDropDeploymentRecord/default.view=UTF-8
+encoding//WebContent/CreateReleaseDeploymentRecord/default.view=UTF-8
+encoding//WebContent/DropDeploymentSeperator/default.view=UTF-8
+encoding//WebContent/MarkReleaseDeploymentInvalid/default.view=UTF-8
+encoding//WebContent/OrderAssets/IntegrationServer.view=UTF-8
+encoding//WebContent/OrderAssets/MWS.view=UTF-8
+encoding//WebContent/OrderAssets/database.view=UTF-8
+encoding//WebContent/ReleaseDeploymentSeperator/default.view=UTF-8
+encoding//WebContent/SealDropDeployment/default.view=UTF-8
+encoding//WebContent/ShowDropDeployment/default.view=UTF-8

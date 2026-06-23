@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='OrderAssetsDefaultviewView' />
+  <property name='preferencesBean' value='OrderAssets' />
+  <design-time-attribute name='portlet' value='OrderAssets' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='defaultForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name==&apos;SysAdmin&apos;}' />
+      <property name='id' value='orderAssetsPropertyGroup' />
+      <property name='label' value='Order Deployment Assets' />
+      <property name='rendered' value='#{OrderAssetsDefaultviewView.getDropDeploymentSealedCount.result.sealed_count!=0}' />
+      <control component-type='javax.faces.HtmlInputHidden' renderer-type='javax.faces.Hidden'>
+        <property name='id' value='selectedViewHiddenInput' />
+        <property name='value' value='#{OrderAssetsDefaultviewView.displayedView}' />
+      </control>
+      <control component-type='com.webmethods.caf.faces.list.async.Tabs' renderer-type='com.webmethods.caf.faces.list.async.Tabs'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='tabs1' />
+        <property name='rows' value='0' />
+        <property name='selected' value='#{row[1] == OrderAssetsDefaultviewView.displayedView}' />
+        <property name='value' value='#{OrderAssetsDefaultviewView.views}' />
+        <property name='var' value='row' />
+        <control component-type='com.webmethods.caf.faces.command.async.Link' renderer-type='com.webmethods.caf.faces.command.async.Link'>
+          <property name='action' value='#{OrderAssetsDefaultviewView.selectViewAction}' />
+          <property name='id' value='link' />
+          <property name='onblur' value=' ' />
+          <property name='ondblclick' value=' ' />
+          <property name='onfocus' value=' ' />
+          <property name='onkeydown' value=' ' />
+          <property name='onkeypress' value=' ' />
+          <property name='onkeyup' value=' ' />
+          <property name='onmousedown' value=' ' />
+          <property name='onmousemove' value=' ' />
+          <property name='onmouseout' value=' ' />
+          <property name='onmouseover' value=' ' />
+          <property name='onmouseup' value=' ' />
+          <property name='value' value='#{row[1]}' />
+          <control component-type='javax.faces.Parameter' renderer-type=''>
+            <property name='name' value='selectViewInput' />
+            <property name='value' value='#{row[1]}' />
+          </control>
+          <control component-type='javax.faces.Parameter' renderer-type=''>
+            <property name='name' value='selectCurrentView' />
+            <property name='value' value='#{row[0]}' />
+          </control>
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.logic.Import' renderer-type=''>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='importDatabase' />
+        <property name='value' value='#{OrderAssetsDefaultviewView.currentView}' />
+      </control>
+    </control>
+  </control>
+</view>

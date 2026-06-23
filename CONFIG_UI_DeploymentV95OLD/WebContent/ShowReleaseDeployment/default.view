@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <property name="pageManagedBean" value="ShowReleaseDeploymentDefaultviewView" />
+    <property name="preferencesBean" value="ShowReleaseDeployment" />
+    <design-time-attribute name="portlet" value="ShowReleaseDeployment" />
+    <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'></control>
+	<control component-type='javax.faces.HtmlForm' renderer-type='javax.faces.Form'>
+    	<property name='id' value='defaultForm' />
+    	<property name='defaultFocus' value='_first' />
+  	</control>
+</view>

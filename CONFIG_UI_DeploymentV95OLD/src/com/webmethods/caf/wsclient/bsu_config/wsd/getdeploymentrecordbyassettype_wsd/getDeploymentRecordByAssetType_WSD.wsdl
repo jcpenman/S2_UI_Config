@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getDeploymentRecordByAssetType_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getDeploymentRecordByAssetType_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getDeploymentRecordByAssetType_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getDeploymentRecordByAssetType_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getDeploymentRecordByAssetType_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="getDeploymentRecordByAssetType">
+            <xsd:sequence>
+              <xsd:element name="assetType" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="getDeploymentRecordByAssetTypeResponse">
+            <xsd:sequence>
+              <xsd:element name="drop_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="deployment_records" nillable="true" type="tns:ArrayOfdeployment_records"/>
+              <xsd:element name="totalDeploymentRecords" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="deployment_records">
+            <xsd:sequence>
+              <xsd:element name="contents_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="asset_type_id" nillable="true" type="xsd:string"/>
+              <xsd:element name="filename" nillable="true" type="xsd:string"/>
+              <xsd:element name="deploy_order" nillable="true" type="xsd:string"/>
+              <xsd:element name="drop_content_order_id" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfdeployment_records">
+<xsd:sequence>
+			<xsd:element name="ArrayOfdeployment_recordsItem" type="tns:deployment_records" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="getDeploymentRecordByAssetType" type="tns:getDeploymentRecordByAssetType"/>
+			<xsd:element name="getDeploymentRecordByAssetTypeResponse" type="tns:getDeploymentRecordByAssetTypeResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getDeploymentRecordByAssetType_WSD_PortType_getDeploymentRecordByAssetType">
+    <wsdl:part name="parameters" element="tns:getDeploymentRecordByAssetType">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getDeploymentRecordByAssetType_WSD_PortType_getDeploymentRecordByAssetTypeResponse">
+    <wsdl:part name="parameters" element="tns:getDeploymentRecordByAssetTypeResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getDeploymentRecordByAssetType_WSD_PortType">
+    <wsdl:operation name="getDeploymentRecordByAssetType">
+      <wsdl:input message="tns:getDeploymentRecordByAssetType_WSD_PortType_getDeploymentRecordByAssetType">
+    </wsdl:input>
+      <wsdl:output message="tns:getDeploymentRecordByAssetType_WSD_PortType_getDeploymentRecordByAssetTypeResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getDeploymentRecordByAssetType_WSD_Binder" type="tns:getDeploymentRecordByAssetType_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="getDeploymentRecordByAssetType">
+      <soap:operation soapAction="BSU_Config_WSD_getDeploymentRecordByAssetType_WSD_Binder_getDeploymentRecordByAssetType" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getDeploymentRecordByAssetType_WSD">
+    <wsdl:port name="BSU_Config_WSD_getDeploymentRecordByAssetType_WSD_Port" binding="tns:BSU_Config_WSD_getDeploymentRecordByAssetType_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:getDeploymentRecordByAssetType_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

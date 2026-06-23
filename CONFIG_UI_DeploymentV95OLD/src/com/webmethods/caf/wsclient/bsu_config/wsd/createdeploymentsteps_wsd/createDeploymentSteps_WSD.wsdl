@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="createDeploymentSteps_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/createDeploymentSteps_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/createDeploymentSteps_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/createDeploymentSteps_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/createDeploymentSteps_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="createDeploymentSteps">
+            <xsd:sequence>
+              <xsd:element name="IS" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="MWS" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="DB" nillable="true" type="xsd:boolean"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="createDeploymentStepsResponse">
+            <xsd:sequence>
+              <xsd:element name="error_boolean" nillable="true" type="xsd:string"/>
+              <xsd:element name="error_text" nillable="true" type="xsd:string"/>
+              <xsd:element name="DeploymentSteps" nillable="true" type="tns:ArrayOfDeploymentSteps"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="DeploymentSteps">
+            <xsd:sequence>
+              <xsd:element name="Step" nillable="true" type="xsd:string"/>
+              <xsd:element name="Description" nillable="true" type="xsd:string"/>
+              <xsd:element name="Type" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfDeploymentSteps">
+<xsd:sequence>
+			<xsd:element name="ArrayOfDeploymentStepsItem" type="tns:DeploymentSteps" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="createDeploymentSteps" type="tns:createDeploymentSteps"/>
+			<xsd:element name="createDeploymentStepsResponse" type="tns:createDeploymentStepsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="createDeploymentSteps_WSD_PortType_createDeploymentStepsResponse">
+    <wsdl:part name="parameters" element="tns:createDeploymentStepsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="createDeploymentSteps_WSD_PortType_createDeploymentSteps">
+    <wsdl:part name="parameters" element="tns:createDeploymentSteps">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="createDeploymentSteps_WSD_PortType">
+    <wsdl:operation name="createDeploymentSteps">
+      <wsdl:input message="tns:createDeploymentSteps_WSD_PortType_createDeploymentSteps">
+    </wsdl:input>
+      <wsdl:output message="tns:createDeploymentSteps_WSD_PortType_createDeploymentStepsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_createDeploymentSteps_WSD_Binder" type="tns:createDeploymentSteps_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="createDeploymentSteps">
+      <soap:operation soapAction="BSU_Config_WSD_createDeploymentSteps_WSD_Binder_createDeploymentSteps" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="createDeploymentSteps_WSD">
+    <wsdl:port name="BSU_Config_WSD_createDeploymentSteps_WSD_Port" binding="tns:BSU_Config_WSD_createDeploymentSteps_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:createDeploymentSteps_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="getISAssets_WSD" targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getISAssets_WSD" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getISAssets_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://WMSTEPSIS/BSU_Config/WSD/getISAssets_WSD" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://WMSTEPSIS/BSU_Config/WSD/getISAssets_WSD" xmlns:SOAP_ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+          
+          <xsd:complexType name="get_ISAssets">
+            <xsd:sequence>
+              <xsd:element name="assetType" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="get_ISAssetsResponse">
+            <xsd:sequence>
+              <xsd:element name="Files" nillable="true" type="tns:ArrayOfstring"/>
+              <xsd:element name="isErrorPresent" nillable="true" type="xsd:boolean"/>
+              <xsd:element name="Error_Message" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+          <xsd:complexType name="ArrayOfstring">
+<xsd:sequence>
+			<xsd:element name="ArrayOfstringItem" type="xsd:string" maxOccurs="unbounded"/>
+		</xsd:sequence>
+
+          </xsd:complexType>
+        			<xsd:element name="get_ISAssets" type="tns:get_ISAssets"/>
+			<xsd:element name="get_ISAssetsResponse" type="tns:get_ISAssetsResponse"/>
+	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getISAssets_WSD_PortType_get_ISAssetsResponse">
+    <wsdl:part name="parameters" element="tns:get_ISAssetsResponse">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:message name="getISAssets_WSD_PortType_get_ISAssets">
+    <wsdl:part name="parameters" element="tns:get_ISAssets">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="getISAssets_WSD_PortType">
+    <wsdl:operation name="get_ISAssets">
+      <wsdl:input message="tns:getISAssets_WSD_PortType_get_ISAssets">
+    </wsdl:input>
+      <wsdl:output message="tns:getISAssets_WSD_PortType_get_ISAssetsResponse">
+    </wsdl:output>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BSU_Config_WSD_getISAssets_WSD_Binder" type="tns:getISAssets_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="get_ISAssets">
+      <soap:operation soapAction="BSU_Config_WSD_getISAssets_WSD_Binder_get_ISAssets" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="getISAssets_WSD">
+    <wsdl:port name="BSU_Config_WSD_getISAssets_WSD_Port" binding="tns:BSU_Config_WSD_getISAssets_WSD_Binder">
+      <soap:address location="http://WMSTEPSIS:5555/ws/BSU_Config.WSD:getISAssets_WSD"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

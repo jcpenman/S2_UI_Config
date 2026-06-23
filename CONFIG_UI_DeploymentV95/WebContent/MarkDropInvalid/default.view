@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<view>
+  <property name='pageManagedBean' value='MarkDropInvalidDefaultviewView' />
+  <property name='preferencesBean' value='MarkDropInvalid' />
+  <design-time-attribute name='portlet' value='MarkDropInvalid' />
+  <design-time-attribute name='convertedFile' value='true' />
+  <control component-type='com.webmethods.caf.faces.output.ErrorMessages' renderer-type='com.webmethods.caf.faces.output.ErrorMessages'>
+  </control>
+  <control component-type='com.webmethods.caf.faces.command.CommandForm' renderer-type='com.webmethods.caf.faces.Form'>
+    <property name='defaultFocus' value='_first' />
+    <property name='id' value='markDropInvalidForm' />
+    <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertyGroup'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='disabled' value='#{facesContext.externalContext.userPrincipal.name == &apos;SysAdmin&apos;|| (!securityRoles[&quot;BSUDeveloperRole&quot;])}' />
+      <property name='id' value='invalidateDropDeploymentPropertyGroup' />
+      <property name='label' value='Mark Drop Deployment Invalid' />
+      <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='dropPropertyLine' />
+        <property name='label' value='Drop' />
+        <control component-type='com.webmethods.caf.faces.SelectOneMenu' renderer-type='com.webmethods.caf.faces.Menu'>
+          <property name='disabledClass' value='disabled' />
+          <property name='enabledClass' value='enabled' />
+          <property name='id' value='htmlSelectOneMenu' />
+          <property name='onchange' value='CAF.model(&apos;#{activePageBean.clientIds[&apos;populateDetailsHiddenCmd&apos;]}&apos;).raise();' />
+          <property name='onclick' value=' ' />
+          <property name='value' value='#{MarkDropInvalidDefaultviewView.dropId}' />
+          <property name='width' value='input20' />
+          <control component-type='javax.faces.SelectItem' renderer-type=''>
+            <property name='id' value='nullSelectItem' />
+            <property name='itemLabel' value='Please select...' />
+          </control>
+          <control component-type='javax.faces.SelectItems' renderer-type=''>
+            <property name='value' value='#{MarkDropInvalidDefaultviewView.validDropDeploymentsProvider}' />
+          </control>
+        </control>
+        <control component-type='com.webmethods.caf.faces.command.async.Hidden' renderer-type='com.webmethods.caf.faces.command.async.Hidden'>
+          <property name='action' value='#{MarkDropInvalidDefaultviewView.populateDetails}' signature='java.lang.String action()' />
+          <property name='id' value='populateDetailsHiddenCmd' />
+          <property name='refresh' value='markDropInvalidForm' />
+        </control>
+      </control>
+      <control component-type='com.webmethods.caf.faces.panel.HideablePanel' renderer-type='com.webmethods.caf.faces.panel.HideablePanel'>
+        <design-time-attribute name='rolledUp' value='true' />
+        <property name='id' value='detailsHideablePanel' />
+        <property name='visible' value='#{MarkDropInvalidDefaultviewView.showDetails}' />
+        <control component-type='com.webmethods.caf.faces.panel.PropertyGroup' renderer-type='com.webmethods.caf.faces.panel.PropertySubGroup'>
+          <design-time-attribute name='rolledUp' value='true' />
+          <property name='id' value='dropDetailsSubGroup' />
+          <property name='label' value='Valid Drop Deployment' />
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='true' />
+            <property name='id' value='propertyLine1' />
+            <property name='label' value='Description' />
+            <control component-type='com.webmethods.caf.faces.standard.HtmlInputTextarea' renderer-type='com.webmethods.caf.faces.Textarea'>
+              <property name='cols' value='50' />
+              <property name='disabled' value='true' />
+              <property name='id' value='htmlInputTextarea' />
+              <property name='readonly' value='true' />
+              <property name='rows' value='10' />
+              <property name='value' value='#{MarkDropInvalidDefaultviewView.validDropDeployment.description}' />
+              <property name='width' value='input20' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='true' />
+            <property name='id' value='propertyLine2' />
+            <property name='label' value='Created By' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText2' />
+              <property name='value' value='#{MarkDropInvalidDefaultviewView.validDropDeployment.createdBy}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='true' />
+            <property name='id' value='propertyLine3' />
+            <property name='label' value='Created Date' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText3' />
+              <property name='value' value='#{MarkDropInvalidDefaultviewView.validDropDeployment.createdDate}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.PropertyLine' renderer-type='com.webmethods.caf.faces.panel.PropertyLine'>
+            <design-time-attribute name='rolledUp' value='true' />
+            <property name='id' value='propertyLine4' />
+            <property name='label' value='Sealed' />
+            <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+              <property name='id' value='htmlOutputText4' />
+              <property name='value' value='#{MarkDropInvalidDefaultviewView.validDropDeployment.sealed}' />
+            </control>
+          </control>
+          <control component-type='com.webmethods.caf.faces.panel.BlockEdgePanel' renderer-type='com.webmethods.caf.faces.panel.BlockEdgePanel'>
+            <design-time-attribute name='rolledUp' value='true' />
+            <property name='id' value='blockEdgePanel' />
+            <facet name='rightEdge'>
+              <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+                <property name='for' value='markDropInvalidForm:invalidateDropModalDialog' />
+                <property name='id' value='markInvalidOneWayToggleButton' />
+                <property name='rendered' value='#{MarkDropInvalidDefaultviewView.dropId!=&apos;&apos;}' />
+                <property name='value' value='Mark Invalid' />
+              </control>
+            </facet>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control component-type='com.webmethods.caf.faces.panel.ModalDialog' renderer-type='com.webmethods.caf.faces.panel.ModalDialog'>
+      <design-time-attribute name='rolledUp' value='true' />
+      <property name='id' value='invalidateDropModalDialog' />
+      <property name='style' value='background-color: #FF8080' />
+      <facet name='title'>
+        <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+          <property name='id' value='htmlOutputText' />
+          <property name='style' value='color: #000000' />
+          <property name='value' value='Confirm mark invalid' />
+        </control>
+      </facet>
+      <facet name='submit'>
+        <control component-type='com.webmethods.caf.faces.command.async.Button' renderer-type='com.webmethods.caf.faces.command.async.Button'>
+          <property name='action' value='#{MarkDropInvalidDefaultviewView.invalidateDrop}' signature='java.lang.String action()' />
+          <property name='id' value='invalidateConfirmButton' />
+          <property name='style' value='background-color: #FF6262; color: #000000' />
+          <property name='value' value='Invalidate' />
+        </control>
+      </facet>
+      <facet name='cancel'>
+        <control component-type='com.webmethods.caf.faces.toggle.OneWayToggleButton' renderer-type='com.webmethods.caf.faces.toggle.OneWayToggleButton'>
+          <property name='for' value='markDropInvalidForm:invalidateDropModalDialog' />
+          <property name='id' value='invalidateCancelButton' />
+          <property name='style' value='background-color: #B3FFB3; color: #000000' />
+          <property name='value' value='Cancel' />
+          <property name='way' value='hide' />
+        </control>
+      </facet>
+      <control component-type='javax.faces.HtmlOutputText' renderer-type='com.webmethods.caf.faces.Text'>
+        <property name='id' value='htmlOutputText1' />
+        <property name='style' value='color: #000000; font-size: 14px; font-weight: bolder; font-style: oblique' />
+        <property name='value' value='Please confirm that you wish to invalidate Drop #{MarkDropInvalidDefaultviewView.dropId}. This cannot be reverted via the user interface.' />
+      </control>
+    </control>
+  </control>
+</view>

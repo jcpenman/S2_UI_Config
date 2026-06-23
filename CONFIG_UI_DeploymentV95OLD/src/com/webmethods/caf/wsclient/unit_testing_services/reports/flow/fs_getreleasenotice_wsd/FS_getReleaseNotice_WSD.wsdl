@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wsdl:definitions name="FS_getReleaseNotice_WSD" targetNamespace="http://saas204/Unit_Testing_services.Reports.flow" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soapjms="http://www.w3.org/2010/soapjms/" xmlns:tns="http://saas204/Unit_Testing_services.Reports.flow" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://saas204/Unit_Testing_services.Reports.flow" xmlns:tns="http://saas204/Unit_Testing_services.Reports.flow" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+          <xsd:element name="FS_getReleaseNotice" type="tns:FS_getReleaseNotice"/>
+          <xsd:complexType name="FS_getReleaseNotice">
+            <xsd:sequence>
+              <xsd:element name="Release" nillable="true" type="xsd:string"/>
+              <xsd:element name="emailAddress" nillable="true" type="xsd:string"/>
+            </xsd:sequence>
+          </xsd:complexType>
+        	</xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="FS_getReleaseNotice_WSD_PortType_FS_getReleaseNotice">
+    <wsdl:part name="parameters" element="tns:FS_getReleaseNotice">
+    </wsdl:part>
+  </wsdl:message>
+  <wsdl:portType name="FS_getReleaseNotice_WSD_PortType">
+    <wsdl:operation name="FS_getReleaseNotice">
+      <wsdl:input message="tns:FS_getReleaseNotice_WSD_PortType_FS_getReleaseNotice">
+    </wsdl:input>
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="Unit_Testing_services_Reports_flow_FS_getReleaseNotice_WSD_Binder" type="tns:FS_getReleaseNotice_WSD_PortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <wsdl:operation name="FS_getReleaseNotice">
+      <soap:operation soapAction="Unit_Testing_services_Reports_flow_FS_getReleaseNotice_WSD_Binder_FS_getReleaseNotice" style="document"/>
+      <wsdl:input>
+        <soap:body parts="parameters" use="literal"/>
+      </wsdl:input>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Unit_Testing_services.Reports.flow.FS_getReleaseNotice_WSD">
+    <wsdl:port name="Unit_Testing_services_Reports_flow_FS_getReleaseNotice_WSD_Port" binding="tns:Unit_Testing_services_Reports_flow_FS_getReleaseNotice_WSD_Binder">
+      <soap:address location="http://saas204:5555/ws/Unit_Testing_services.Reports.flow.FS_getReleaseNotice_WSD/Unit_Testing_services_Reports_flow_FS_getReleaseNotice_WSD_Port"/>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
